@@ -1,69 +1,58 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>DIS — Walt Disney</title>
-<style>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DIS — Walt Disney — Speculative Stocks News</title><style>
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{margin:0;background:#f2f2f7;color:#1c1c1e;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65}
+  .home{margin:0 0 12px}
+  .home a{display:inline-block;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#fff;font-size:15px}
   .wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
   header{background:#fff;border-radius:20px;padding:22px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
   h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
   .meta{color:#6b7280;font-size:15px;margin:0}
-  .home{margin:0 0 12px}
-  .home a{display:inline-block;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#fff;font-size:15px}
-  a.card{display:block;background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08);color:#1c1c1e;text-decoration:none}
-  a.card strong{display:block;font-size:20px;color:#0b5cab}
-  a.card span{color:#6b7280;font-size:15.5px}
-  section.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
-  h2{font-size:20px;line-height:1.3;margin:0 0 10px}
-  ul{margin:6px 0 12px;padding-left:22px}
-  li{margin:10px 0}
-  .date{display:inline-block;background:#e6f4ea;color:#14532d;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:6px}
-  .why{color:#55565a;font-size:15.5px}
-  .none{color:#6b7280;font-size:16px;margin:0 0 12px}
-  a{color:#0b5cab;font-weight:600;text-decoration:none}
-  section.card a{display:inline-block;margin-top:8px;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#f4f8ff;font-size:15px}
   .filter{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
   .filter label{display:block;font-weight:700;margin-bottom:8px}
-  .filter select,.filter input{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #c7d9f5;border-radius:12px;background:#f4f8ff;color:#1c1c1e;margin-bottom:10px}
+  .filter select{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #c7d9f5;border-radius:12px;background:#f4f8ff;color:#1c1c1e}
+  .note{background:#eef4ff;border:1px solid #dbe7ff;border-radius:16px;padding:16px;margin-bottom:16px;font-size:15.5px}
+  .note strong{color:#0b3d91}
+  section.card{background:#fff;border-radius:16px;padding:18px 18px 6px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h2{font-size:20px;line-height:1.3;margin:0 0 10px}
+  ul{margin:6px 0 12px;padding-left:22px}
+  li{margin:14px 0}
+  li::marker{color:#0e7a5f;font-weight:700}
+  .date{display:inline-block;background:#e6f4ea;color:#14532d;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+  .why{color:#55565a;font-size:15.5px}
+  a{color:#0b5cab;font-weight:600;text-decoration:none}
+  section.card a{display:inline-block;margin-top:8px;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#f4f8ff;font-size:15px}
+  .none{color:#6b7280;font-size:16px;margin:0 0 12px}
   footer{color:#6b7280;font-size:13.5px;line-height:1.5;padding:8px 4px 0}
   @media (min-width:700px){.wrap{padding:28px 20px 48px} h1{font-size:32px}}
-  @media (max-width:480px){body{font-size:17px} .wrap{padding:12px} header{padding:20px 16px} section.card{padding:16px} h1{font-size:26px} h2{font-size:19px}}
+  @media (max-width:480px){body{font-size:17px} .wrap{padding:12px} header{padding:20px 16px} section.card{padding:16px 16px 4px} h1{font-size:26px} h2{font-size:19px}}
   @media (prefers-color-scheme:dark){
     body{background:#000;color:#f2f2f7}
-    header,section.card,a.card,.filter{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
-    .meta,a.card span,footer,.none{color:#9ca3af}
+    header,section.card{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .meta,.none,footer{color:#9ca3af}
     .home a{background:#1c1c1e;border-color:#2a4a73;color:#9cc3ff}
-    .filter select,.filter input{background:#12233f;border-color:#2a4a73;color:#f2f2f7}
+    .filter{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .filter select{background:#12233f;border-color:#2a4a73;color:#f2f2f7}
+    .note{background:#12233f;border-color:#1e3a5f}
+    .note strong{color:#9cc3ff}
     .date{background:#14331f;color:#a7f3c8}
     .why{color:#b0b3b8}
     a{color:#7fb3ff}
     section.card a{background:#12233f;border-color:#2a4a73;color:#9cc3ff}
-    a.card strong{color:#9cc3ff}
   }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <p class="home"><a href="../index.html">&larr; Back to home</a></p>
-  <header>
-    <h1>DIS — Walt Disney</h1>
-    <p class="meta">Source feed: Speculative Stocks News &middot; Window: November 25&ndash;December 2, 2026 (Wednesday, December 2, 2026, 7:15 AM ET run) &middot; Updated in weekday feeds</p>
-  </header>
-  <section class="card" data-company="DIS">
+</style></head>
+<body><div class="wrap">
+<p class="home"><a href="../index.html">&larr; Back to home</a> <a href="../speculative-news.html">&larr; Back to the feed</a></p>
+<header><h1>DIS — Walt Disney</h1><p class="meta">Speculative Stocks News &middot; Last updated: Thursday, December 3, 2026, 7:15 AM ET &middot; Window: November 26&ndash;December 3, 2026</p></header>
+<section class="card" data-company="DIS">
   <h2>DIS — Walt Disney</h2>
   <ul>
-    <li><span class="date">2026-11-25</span> — U.S. District Judge Loren AliKhan granted ABC and Disney a preliminary injunction blocking the FCC from conducting an early review of the broadcast licences of ABC&#x27;s eight owned stations, finding the network likely to succeed on its First Amendment claim that the review was retaliation for programming critical of President Trump, and denied the FCC&#x27;s motion to dismiss the suit; the FCC&#x27;s separate probes into Disney&#x27;s employment practices and “The View” continue. <span class="why">Why it matters: removes a near-term regulatory overhang on Disney&#x27;s owned TV stations, though the injunction is limited to the early-renewal proceedings and the underlying suit continues.</span> <a href="https://www.wvlt.tv/2026/11/26/judge-blocks-fcc-early-license-review-abc-which-network-says-has-had-chilling-effect/">AP, via WVLT</a></li>
-    <li><span class="date">2026-11-30</span> — Final Thanksgiving actuals put Disney Animation&rsquo;s Hexed at $32.01 million domestic over November 25&ndash;29 ($20.13 million Friday&ndash;Sunday, third place) and $55.92 million worldwide as of November 30 &mdash; below the $57 million worldwide Sunday studio estimate and well below Disney&rsquo;s reported projection of about $45 million domestic, for a film budgeted above $200 million before marketing. <span class="why">Why it matters: it confirms a Wish-like trajectory (Wish opened to $31.6 million domestic in 2023), raising writedown risk in Studio Entertainment that Avengers: Doomsday (December 18) would need to offset, though an A- CinemaScore and no new family animation until Christmas leave room for holiday legs.</span> <a href="https://www.thewrap.com/culture-lifestyle/culture/hunger-games-up-hexed-down-and-more-takeaways-from-the-thanksgiving-box-office/">TheWrap</a></li>
+    <li><span class="date">2026-11-30</span> — Final Thanksgiving actuals put Disney Animation&rsquo;s Hexed at $32.01 million domestic over November 25&ndash;29 ($20.13 million Friday&ndash;Sunday, third place) and $55.92 million worldwide as of November 30 &mdash; below the $57 million worldwide Sunday studio estimate and well below Disney&rsquo;s reported projection of about $45 million domestic, for a film budgeted above $200 million before marketing. <span class="why">Why it matters: it confirms a Wish-like trajectory (Wish opened to $31.6 million domestic in 2023), raising writedown risk in Studio Entertainment that Avengers: Doomsday (December 18) would need to offset, though an A- CinemaScore and no new family animation until Christmas leave room for holiday legs. Through December 1 the domestic gross reached $33.6 million, with international at $23.9 million as of December 2.</span> <a href="https://www.the-numbers.com/movie/Disneys-Hexed-(2026)">The Numbers</a> <a href="https://www.thewrap.com/culture-lifestyle/culture/hunger-games-up-hexed-down-and-more-takeaways-from-the-thanksgiving-box-office/">TheWrap</a></li>
     <li><span class="date">2026-12-01</span> — Disney confirmed Hulu + Live TV is now accessible inside the Disney+ app for eligible subscribers &mdash; 100+ live channels, DVR, channel guide and a Live Hub alongside Disney, Hulu and ESPN on-demand &mdash; with Paramount+ with SHOWTIME and STARZ premium add-ons to be purchasable through Disney+ later this week; Hulu standalone, bundle and Hulu + Live TV plans remain available for now. <span class="why">Why it matters: it is the live-TV step of the unified Disney+/Hulu app strategy behind Disney&rsquo;s streaming-margin and cost-savings plan, consolidating viewing, advertising inventory and billing in one app and adding third-party aggregation revenue, though it executes a previously announced integration rather than changing guidance.</span> <a href="https://www.cbr.com/disney-integrates-hulu-ahead-of-phaseout/">CBR</a></li>
   </ul>
-  <p class="none">Disney reported fiscal Q4 2026 on November 17, just outside this window: adjusted EPS of $1.77 versus about $1.67 consensus, revenue of $25.9 billion (+16% versus about $25.2 billion expected), and total segment operating income of $5.0 billion (+43%); Experiences revenue was $10.1 billion (+15%, a record quarter and full year) and streaming SVOD operating income doubled to $824 million; the board raised the annual dividend 33% to $2.00 per share (two $1 installments, January 22 and July 13, 2027), guided cash content spending of about $26 billion in fiscal 2027 (+9%), about $3 billion of operating-expense cuts by fiscal 2029, reiterated double-digit adjusted EPS growth in fiscal 2027, and is targeting about $9 billion of buybacks — though fiscal 2026 included a 53rd week that added about $1.6 billion of revenue and about $0.17 of EPS to Q4, flattering the year-on-year comparison. Disney also said it will stop reporting streaming (SVOD) operating income separately from the first quarter of fiscal 2027 — “we do not plan to continue providing this disclosure going forward” — a year after it stopped disclosing Disney+ subscriber counts. Chief financial officer Hugh Johnston told CNBC after the results that Disney expects more layoffs, on top of $392 million of severance booked in fiscal 2026, as part of the roughly $3 billion of run-rate savings targeted by fiscal 2029; Disney+ and Hulu move to a fully unified experience from December 2026. Chief executive Josh D&#x27;Amaro said on the November 17 call that an in-house AI rendering tool cuts film-rendering compute needs by about 30%, and called the co-exclusive Netflix licensing deal a “smart bet” (TheStreet, November 19). The Craft Maintenance Council&#x27;s November 22 ratification deadline passed with the second offer rejected, so the proposal reverts to a strike-authorization vote; no date has been set, talks are expected to resume in December, and a strike would require a 14-day termination notice if December talks fail. Principal accounting officer Brent A. Woodford notified Disney of his retirement after 23 years on November 23; he stays in the role through February 14, 2027 and as an employee through June 1, 2027, with senior controller David L. Haskett succeeding him as principal accounting officer on February 15, 2027 — a planned, orderly handover. Disney announced a multiyear strategic partnership with Adobe on November 9, outside this window, to develop customized artificial intelligence tools for its theme parks, cruise operations, film studios and ESPN. Disney will debut “Ozzy Fox,” a children&#x27;s series animated with AI tools from French startup Animaj, on Disney+ in December, as part of CEO Josh D&#x27;Amaro&#x27;s push to bring AI into animation, finance and film; the same report said a planned $1 billion OpenAI partnership licensing 200+ characters for AI short videos collapsed. The fiscal Q4 quarter had an extra week, expected to add about $600 million to total segment operating income — a benefit that will not recur in fiscal 2027. Deadline reported on November 24 that the final Avengers: Doomsday trailer drew 563 million views in 24 hours, a Disney record and the second-most-viewed trailer ever behind Spider-Man: Brand New Day&rsquo;s 718.6 million &mdash; a demand indicator, not revenue, for the December 18 release, which opens the same day as Dune: Part Three. The Southern Regional Council of Carpenters&rsquo; unfair labor practice charge (NLRB case 12-CA-399130, filed November 12, reported November 23) alleging Disney managers told maintenance workers they were &ldquo;replaceable&rdquo; if they struck is now just outside this window; the charge is unproven, Disney did not respond to requests for comment, and no strike is called. On the ABC injunction above: FCC Chairman Brendan Carr said on November 28 the injunction is &ldquo;wrong on the facts, wrong on the law&rdquo; and &ldquo;we&rsquo;ll be able to appeal that,&rdquo; after telling CNBC on November 27 the FCC would continue to look to appeal; no notice of appeal had been reported filed as of December 2 morning, with the government&rsquo;s appeal window running to about January 24, 2027. The FCC&rsquo;s compliance status report and ABC&rsquo;s $1 bond are due today, December 2, and a joint next-steps report is due December 9 &mdash; neither had been reported by this run. NRG&rsquo;s first three-week tracking, reported November 25, puts Avengers: Doomsday at a $270 million-plus North American opening for December 18&ndash;20 &mdash; NRG&rsquo;s highest first projection for any film, against $180 million for Spider-Man: Brand New Day &mdash; with Dune: Part Three, opening the same day, at $75 million-plus and US presales past $100 million; tracking is a forecast, and NRG&rsquo;s next weekly update was expected around December 2. December 1 Hexed articles re-report the November 30 actuals in the bullet above, adding only framing (about $200 million production budget; pre-opening expectations of $35&ndash;45 million for the three-day weekend against $20.13 million actual).</p>
+  <p class="none">The November 25 preliminary injunction blocking the FCC&rsquo;s early ABC licence review rolled out of the window today; the underlying suit continues. Disney reported fiscal Q4 2026 on November 17, just outside this window: adjusted EPS of $1.77 versus about $1.67 consensus, revenue of $25.9 billion (+16% versus about $25.2 billion expected), and total segment operating income of $5.0 billion (+43%); Experiences revenue was $10.1 billion (+15%, a record quarter and full year) and streaming SVOD operating income doubled to $824 million; the board raised the annual dividend 33% to $2.00 per share (two $1 installments, January 22 and July 13, 2027), guided cash content spending of about $26 billion in fiscal 2027 (+9%), about $3 billion of operating-expense cuts by fiscal 2029, reiterated double-digit adjusted EPS growth in fiscal 2027, and is targeting about $9 billion of buybacks — though fiscal 2026 included a 53rd week that added about $1.6 billion of revenue and about $0.17 of EPS to Q4, flattering the year-on-year comparison. Disney also said it will stop reporting streaming (SVOD) operating income separately from the first quarter of fiscal 2027 — “we do not plan to continue providing this disclosure going forward” — a year after it stopped disclosing Disney+ subscriber counts. Chief financial officer Hugh Johnston told CNBC after the results that Disney expects more layoffs, on top of $392 million of severance booked in fiscal 2026, as part of the roughly $3 billion of run-rate savings targeted by fiscal 2029; Disney+ and Hulu move to a fully unified experience from December 2026. Chief executive Josh D&#x27;Amaro said on the November 17 call that an in-house AI rendering tool cuts film-rendering compute needs by about 30%, and called the co-exclusive Netflix licensing deal a “smart bet” (TheStreet, November 19). The Craft Maintenance Council&#x27;s November 22 ratification deadline passed with the second offer rejected, so the proposal reverts to a strike-authorization vote; no date has been set, talks are expected to resume in December, and a strike would require a 14-day termination notice if December talks fail. Principal accounting officer Brent A. Woodford notified Disney of his retirement after 23 years on November 23; he stays in the role through February 14, 2027 and as an employee through June 1, 2027, with senior controller David L. Haskett succeeding him as principal accounting officer on February 15, 2027 — a planned, orderly handover. Disney announced a multiyear strategic partnership with Adobe on November 9, outside this window, to develop customized artificial intelligence tools for its theme parks, cruise operations, film studios and ESPN. Disney will debut “Ozzy Fox,” a children&#x27;s series animated with AI tools from French startup Animaj, on Disney+ in December, as part of CEO Josh D&#x27;Amaro&#x27;s push to bring AI into animation, finance and film; the same report said a planned $1 billion OpenAI partnership licensing 200+ characters for AI short videos collapsed. The fiscal Q4 quarter had an extra week, expected to add about $600 million to total segment operating income — a benefit that will not recur in fiscal 2027. Deadline reported on November 24 that the final Avengers: Doomsday trailer drew 563 million views in 24 hours, a Disney record and the second-most-viewed trailer ever behind Spider-Man: Brand New Day&rsquo;s 718.6 million &mdash; a demand indicator, not revenue, for the December 18 release, which opens the same day as Dune: Part Three. The Southern Regional Council of Carpenters&rsquo; unfair labor practice charge (NLRB case 12-CA-399130, filed November 12, reported November 23) alleging Disney managers told maintenance workers they were &ldquo;replaceable&rdquo; if they struck is now just outside this window; the charge is unproven, Disney did not respond to requests for comment, and no strike is called. On the ABC injunction above: FCC Chairman Brendan Carr said on November 28 the injunction is &ldquo;wrong on the facts, wrong on the law&rdquo; and &ldquo;we&rsquo;ll be able to appeal that,&rdquo; after telling CNBC on November 27 the FCC would continue to look to appeal; no notice of appeal had been reported filed as of December 2 morning, with the government&rsquo;s appeal window running to about January 24, 2027. The FCC&rsquo;s compliance status report and ABC&rsquo;s $1 bond are due today, December 2, and a joint next-steps report is due December 9 &mdash; neither had been reported by this run. NRG&rsquo;s first three-week tracking, reported November 25, puts Avengers: Doomsday at a $270 million-plus North American opening for December 18&ndash;20 &mdash; NRG&rsquo;s highest first projection for any film, against $180 million for Spider-Man: Brand New Day &mdash; with Dune: Part Three, opening the same day, at $75 million-plus and US presales past $100 million; tracking is a forecast, and NRG&rsquo;s next weekly update was expected around December 2. December 1 Hexed articles re-report the November 30 actuals in the bullet above, adding only framing (about $200 million production budget; pre-opening expectations of $35&ndash;45 million for the three-day weekend against $20.13 million actual).</p>
 </section>
-  <p><a href="../speculative-news.html">&larr; Back to Speculative Stocks News</a></p>
-  <footer>Information only, not a recommendation, and no trades are placed.</footer>
-</div>
-</body>
-</html>
+<footer>Information only, not a recommendation, and no trades are placed.</footer>
+</div></body></html>
