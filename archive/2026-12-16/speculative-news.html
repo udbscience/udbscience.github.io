@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Speculative Stocks News — Valuation &amp; Future Prospects</title>
+<style>
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#f2f2f7;color:#1c1c1e;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65}
+  .home{margin:0 0 12px}
+  .home a{display:inline-block;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#fff;font-size:15px}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+  header{background:#fff;border-radius:20px;padding:22px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+  .meta{color:#6b7280;font-size:15px;margin:0}
+  .filter{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .filter label{display:block;font-weight:700;margin-bottom:8px}
+  .filter select{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #c7d9f5;border-radius:12px;background:#f4f8ff;color:#1c1c1e}
+  .note{background:#eef4ff;border:1px solid #dbe7ff;border-radius:16px;padding:16px;margin-bottom:16px;font-size:15.5px}
+  .note strong{color:#0b3d91}
+  section.card{background:#fff;border-radius:16px;padding:18px 18px 6px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h2{font-size:20px;line-height:1.3;margin:0 0 10px}
+  ul{margin:6px 0 12px;padding-left:22px}
+  li{margin:14px 0}
+  li::marker{color:#0e7a5f;font-weight:700}
+  .date{display:inline-block;background:#e6f4ea;color:#14532d;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+  .why{color:#55565a;font-size:15.5px}
+  a{color:#0b5cab;font-weight:600;text-decoration:none}
+  section.card a{display:inline-block;margin-top:8px;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#f4f8ff;font-size:15px}
+  .none{color:#6b7280;font-size:16px;margin:0 0 12px}
+  footer{color:#6b7280;font-size:13.5px;line-height:1.5;padding:8px 4px 0}
+  @media (min-width:700px){.wrap{padding:28px 20px 48px} h1{font-size:32px}}
+  @media (max-width:480px){body{font-size:17px} .wrap{padding:12px} header{padding:20px 16px} section.card{padding:16px 16px 4px} h1{font-size:26px} h2{font-size:19px}}
+  @media (prefers-color-scheme:dark){
+    body{background:#000;color:#f2f2f7}
+    header,section.card{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .meta,.none,footer{color:#9ca3af}
+    .home a{background:#1c1c1e;border-color:#2a4a73;color:#9cc3ff}
+    .filter{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .filter select{background:#12233f;border-color:#2a4a73;color:#f2f2f7}
+    .note{background:#12233f;border-color:#1e3a5f}
+    .note strong{color:#9cc3ff}
+    .date{background:#14331f;color:#a7f3c8}
+    .why{color:#b0b3b8}
+    a{color:#7fb3ff}
+    section.card a{background:#12233f;border-color:#2a4a73;color:#9cc3ff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="home"><a href="../../index.html">&larr; Back to home</a></p>
+  <header>
+    <h1>Speculative Stocks News — Valuation &amp; Future Prospects</h1>
+    <p class="meta">Last updated: Wednesday, December 16, 2026, 7:15 AM ET </p>
+  </header>
+  <div class="note">
+    <strong>Filter:</strong> Only news that could materially affect a company’s valuation or future prospects is included — earnings/guidance, major orders, regulation, litigation, leadership, M&amp;A, capex, pricing, and moat developments. Routine price moves, lone analyst rating changes, and unverified rumors are excluded. SEC filings are not used as a news source here. Window: December 9&ndash;16, 2026. This is information only, not a recommendation, and no trades are placed. PLTR is covered here only, after being moved out of the original news list on October 24, 2026.
+  </div>
+<div class="filter">
+  <label for="companyFilter">Choose a company</label>
+  <select id="companyFilter" aria-label="Choose a company">
+    <option value="all">All companies</option>
+    <option value="ARM">ARM — Arm Holdings</option>
+    <option value="BABA">BABA — Alibaba</option>
+    <option value="CMDB">CMDB — Costamare Bulkers</option>
+    <option value="CMRE">CMRE — Costamare</option>
+    <option value="CRSP">CRSP — CRISPR Therapeutics</option>
+    <option value="CZMWY">CZMWY — Carl Zeiss Meditec ADR</option>
+    <option value="HOOD">HOOD — Robinhood Markets</option>
+    <option value="MGX">MGX — Metagenomi Therapeutics</option>
+    <option value="PLTR">PLTR — Palantir</option>
+    <option value="QYLD">QYLD — Global X Nasdaq 100 Covered Call ETF</option>
+    <option value="RVI">RVI — Robinhood Ventures Fund I</option>
+    <option value="SPCK">SPCK — SPAC and New Issue ETF</option>
+    <option value="SYF">SYF — Synchrony Financial</option>
+    <option value="ZBRA">ZBRA — Zebra Technologies</option>
+  </select>
+  <label for="companySearch">Search</label>
+  <input id="companySearch" type="search" placeholder="Search news, e.g. earnings, merger, pricing" aria-label="Search news" />
+</div>
+    <section class="card" data-company="ARM">
+<h2>ARM — Arm Holdings</h2>
+<ul>
+<li><span class="date">2026-12-15</span><br>The House rejected H.Res. 1699, the replacement rule for the fiscal 2027 NDAA (H.R. 11244), by 212&ndash;216 (Roll Call 359) &mdash; the second rule failure in five days after December 10&rsquo;s 197&ndash;224 rejection &mdash; so there was no debate or final-passage vote on the bill, which carries the MATCH, AI Overwatch and Chip Security Acts; all three remain stalled and are not law, and Reuters reported it was unclear whether the House would try a third time. <span class="why">Why it matters: the failure removes the near-term statutory path for tighter, multilateralized China chip and equipment export controls bearing on Arm&rsquo;s China-exposed customer ecosystem, leaving existing executive controls in place; it is not an Arm-specific ban, and MATCH itself was not voted down.</span><br><a href="https://www.reuters.com/world/us/prospects-us-defense-bill-doubt-after-it-fails-advance-house-2026-12-15/">Reuters (Dec 15)</a></li>
+<li><span class="date">2026-12-10</span><br>China&rsquo;s Ministry of Commerce said it &ldquo;strongly opposed&rdquo; the chip and AI export-control provisions folded into the fiscal 2027 NDAA drafts (the AI Overwatch, Chip Security and MATCH Acts, including an 18-month bar on Blackwell-class exports to China) and warned it would &ldquo;resolutely take countermeasures&rdquo; if Washington proceeds, naming no specific measure; later the same day the House rejected the rule for H.R. 11244 by 197&ndash;224, so the package was not passed and is not law. <span class="why">Why it matters: enacted curbs plus unspecified Chinese retaliation would bear on Arm&rsquo;s China licensing exposure and on the AI-chip demand chain its royalties ride on, but as of December 14 neither the curbs nor any countermeasure is in effect — the risk is a wider US&ndash;China technology rupture, not a current restriction on Arm. On December 14 the House Rules Committee reported a replacement rule for H.R. 11244 by 8&ndash;3 and Dutch PM Jetten raised MATCH with President Trump at the G20; the House then rejected that replacement rule on December 15 (below). The 119th Congress ends January 3, 2027, after which unpassed text dies.</span><br><a href="https://chipdispatch.com/articles/china-vows-retaliation-over-us-blackwell-export-ban-in-ndaa">Chip Dispatch (Reuters reporting)</a></li>
+</ul><p class="none">The December 3 Hunterbrook short-seller investigation of SoftBank&ndash;Arm related-party payments (contested by both companies) now falls outside this window; no regulatory finding or company response dated December 9&ndash;16 was found.</p>
+</section>
+<section class="card" data-company="BABA">
+<h2>BABA — Alibaba</h2>
+<ul>
+<li><span class="date">2026-12-11</span><br>Alibaba established a US$2 billion Euro-Commercial Paper Programme (announced December 11): English-law, unlisted notes clearable via Euroclear/Clearstream or the HKMA Central Moneymarkets Unit, issuable in ten currencies including renminbi and Hong Kong dollars on a discount, fixed or floating basis with tenors up to 364 days; S&amp;P Global Ratings has rated the programme and Barclays acted as arranger — a financing framework only, with no issuance or use of proceeds disclosed. <span class="why">Why it matters: it gives Alibaba up to $2 billion of short-term funding flexibility while it funds heavy AI capex, though nothing has been drawn under it yet.</span><br><a href="https://maples.com/news/maples-group-advises-alibaba-on-us2-billion-euro-commercial-paper-programme">Maples Group announcement (primary)</a></li>
+<li><span class="date">2026-12-15</span><br>A Bloomberg investigation reported that Shanghai Chengxin Network Technology, indirectly 50%-owned by Alibaba Cloud vice-president and partnership member Jiang Jiangwei, rented servers containing restricted Nvidia H100/H200 chips (60 servers in December 2024; 256 H200 servers in July 2025) through businesses linked to alleged chip-diversion figure Shuwei &ldquo;Sam&rdquo; Shao; Bloomberg found no documents showing Chengxin supplied computing power to Alibaba or used Megaspeed-diverted hardware, Alibaba itself has not been accused of wrongdoing, and Alibaba and Jiang declined to comment. <span class="why">Why it matters: an executive-level link to the alleged diversion network raises the risk of broader U.S. restrictions on Alibaba-linked entities and of costlier or scarcer AI compute, even though no Alibaba wrongdoing is alleged in the report.</span><br><a href="https://www.tipranks.com/news/alibaba-baba-faces-fresh-scrutiny-over-restricted-nvidia-ai-chips">TipRanks (Bloomberg investigation, Dec 15)</a></li>
+</ul><p class="none">Also in window: on December 14 SAP Cloud ERP Private went live on Alibaba Cloud in China (five core SAP products now available there, SAP AI Core integrating Qwen; no contract value disclosed, executing the May 2025 partnership); on December 9 Alibaba established an Enterprise AI business unit under ATH (Alibaba Token Hub), integrating Qwen Office, DingTalk, Qoder and Lingyang under Chen Yusen, with no headcount, revenue target or repricing disclosed. December 10&ndash;15 law-firm alerts on <em>Bihan v. Alibaba Group Holding Limited</em> (S.D.N.Y. No. 1:26-cv-10158, filed November 19; lead-plaintiff deadline January 19, 2027) are reminders only, with no new court action found.</p>
+</section>
+<section class="card" data-company="CMDB">
+<h2>CMDB — Costamare Bulkers</h2>
+<p class="none">No important valuation-relevant news found in the window.</p>
+<p class="none">No qualifying news in this window: Costamare Bulkers&rsquo; latest company release remains its November 12 third-quarter report, outside the window (voyage revenue $131.5 million; GAAP net income $16.6 million / $0.68; adjusted net income $12.4 million / $0.51; total liquidity $358.2 million; owned-fleet utilization 94.8%), with $133 million of new loan facilities signed to refinance all existing debt and extend maturities to late 2031 / early 2032. No refinancing completion, charter, vessel transaction or leadership item dated December 9&ndash;16 was found.</p>
+</section>
+<section class="card" data-company="CMRE">
+<h2>CMRE — Costamare</h2>
+<p class="none">No important valuation-relevant news found in the window.</p>
+<p class="none">No qualifying news in this window: Costamare&rsquo;s investor-relations list still ends at its October 28 third-quarter report (adjusted net income $89.4 million / $0.74; voyage revenue $212.1 million; about $6.0 billion of contracted revenues), and no vessel delivery, financing drawdown, charter, dividend declaration or leadership item was announced December 9&ndash;16. December 10 coverage was third-quarter 13F holdings disclosures only, which do not meet the materiality filter.</p>
+</section>
+<section class="card" data-company="CRSP">
+<h2>CRSP — CRISPR Therapeutics</h2>
+<ul>
+<li><span class="date">2026-12-13</span><br>At ASH, CRISPR Therapeutics presented Phase 1/2 data for zugo-cel (zugocabtagene geleucel, formerly CTX112), its allogeneic CD19 CAR T cell therapy, in relapsed or refractory large B-cell lymphoma: at the recommended Phase 2 dose of 600 million CAR+ T cells, the objective response rate was 87% (13/15) and the complete response rate 67% (10/15) in a high-risk population (82% intermediate/high IPI, 76% primary refractory or early relapse), with a 70% estimated probability (95% CI 33–89) of complete responders remaining in complete response beyond 12 months and median duration of response not reached; there were no Grade 4 or 5 CRS or ICANS events, no graft-versus-host disease and no deaths attributed to zugo-cel, with Grade 3 CRS and Grade 3 ICANS each in 18% at the recommended dose. <span class="why">Why it matters: the larger dataset broadly confirms the December 2025 readout (90% ORR / 70% CR in 10 patients) rather than improving on it, so the value question shifts to durability and the regulatory path — the company said it plans to discuss further development in large B-cell lymphoma with regulators, with a possible 2027 Phase 3 start among the options flagged December 3.</span><br><a href="https://stockhouse.com/news/press-releases/2026/12/13/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel-zugo-cel">CRISPR Therapeutics release via GlobeNewswire (primary)</a></li>
+<li><span class="date">2026-12-15</span><br>Final Phase 3 results for Casgevy (exa-cel, Vertex/CRISPR Therapeutics) were published in <em>Nature Medicine</em>: in severe sickle cell disease all 45 evaluable patients achieved at least 12 consecutive months free of severe vaso-occlusive crises counting the CLIMB-131 extension (91.1% within the trial proper; mean follow-up 4.6 years), and in transfusion-dependent &beta;-thalassemia 55 of 56 patients (98.2%) achieved transfusion independence (mean follow-up 4.9 years); both trials were single-arm and open-label. <span class="why">Why it matters: near-five-year durability for an already-approved therapy strengthens the long-term commercial and payer case rather than changing regulatory status.</span><br><a href="https://www.nature.com/articles/s41591-026-04802-y">Nature Medicine — CLIMB SCD-121</a> <a href="https://www.nature.com/articles/s41591-026-04801-z">Nature Medicine — CLIMB THAL-111</a></li>
+</ul>
+</section>
+<section class="card" data-company="CZMWY">
+<h2>CZMWY — Carl Zeiss Meditec ADR</h2>
+<ul>
+<li><span class="date">2026-12-10</span><br>Carl Zeiss Meditec reported fiscal 2025/26 results: revenue &euro;2,174.8 million, down 2.4% (down 0.7% at constant currency), adjusted EBITA &euro;177.0 million at an 8.1% margin (from 11.6%), reported EBITA &minus;&euro;72.1 million after a &euro;182.7 million Ophthalmology goodwill impairment and about &euro;66.4 million of other non-recurring effects, adjusted EPS &euro;1.35 (reported EPS &minus;&euro;1.42), order backlog &euro;372.3 million, and a &euro;0.25 dividend proposed; Ophthalmology revenue fell 5.1% on weaker China intraocular-lens business after a bifocal lens was withdrawn from the public tender, while Microsurgery grew 6.9%. <span class="why">Why it matters: results met the revised forecast range, but the margin drop, China tender hit and impairment confirm a weaker earnings base — the valuation question is now the pace of recovery under the MED Future Program and new chief executive Bronwyn Brophy O&rsquo;Connor (in office since December 1).</span><br><a href="https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/annual-report.html">Carl Zeiss Meditec annual report release (primary)</a></li>
+<li><span class="date">2026-12-10</span><br>For fiscal 2026/27 the company guided to moderate organic revenue growth (portfolio measures reducing revenue by a low double-digit million-euro amount), a significant increase in EBIT and EBITA with comparable margins before non-recurring effects improving by up to one percentage point, non-recurring effects in the mid-double-digit million-euro range, and a medium-term target of returning to an EBITA margin of at least 15%. <span class="why">Why it matters: guidance implies only a gradual first-year margin recovery from 8.1%, so the 15% medium-term target depends on cost and portfolio execution rather than a sharp demand rebound, which management does not expect in equipment or elective procedures.</span><br><a href="https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/annual-report.html">Carl Zeiss Meditec outlook (primary)</a></li>
+</ul>
+<p class="none">December 11 coverage re-reported these December 10 results (including the MED Future restructuring affecting Jena, up to 1,000 jobs group-wide); no new decision dated December 11&ndash;16 was found. A December 16 AROBS agreement to acquire Carl Zeiss Digital Innovation (~&euro;8.8 million) is a carve-out from the ZEISS Group/Carl Zeiss AG, not Carl Zeiss Meditec, with no Meditec-specific financial effect disclosed.</p>
+</section>
+<section class="card" data-company="HOOD">
+<h2>HOOD — Robinhood Markets</h2>
+<ul>
+<li><span class="date">2026-12-15</span><br>Kalshi asked the U.S. Supreme Court to vacate and remand the Ninth Circuit Nevada and Sixth Circuit Ohio/Tennessee rulings allowing states to regulate sports prediction-market contracts, arguing the CFTC&rsquo;s new regulations &ldquo;materially alter the legal landscape&rdquo;; Robinhood, which routes event contracts through Kalshi, has its own pending Supreme Court petition on the Nevada ruling. <span class="why">Why it matters: vacatur would remove two adverse preemption precedents for the event contracts Robinhood distributes, but the filings lift no existing state restriction and the Court has not agreed to hear any of the petitions.</span><br><a href="https://www.reuters.com/legal/government/kalshi-asks-us-supreme-court-intervene-prediction-markets-disputes-2026-12-15/">Reuters (Dec 15)</a></li>
+<li><span class="date">2026-12-14</span><br>Robinhood applied to the OCC for a national trust bank charter (reported December 14&ndash;15), its second federal-charter attempt after withdrawing a traditional national-bank application in 2019; a trust charter covers fiduciary, custody and asset-administration services rather than deposit-taking and lending, and no approval, authorized activities or timetable was disclosed. <span class="why">Why it matters: approval could let Robinhood bring more digital-asset and custody infrastructure in-house under federal supervision and reduce partner-bank reliance, but this is an application only.</span><br><a href="https://finovate.com/robinhood-makes-a-second-bid-for-a-bank-charter/">Finovate, reporting American Banker (Dec 15)</a></li>
+<li><span class="date">2026-12-09&ndash;14</span><br>The prediction-market legal framework kept moving: the CFTC&rsquo;s December 4 final rule (Release 9334-26; aggregate-outcome sports contracts &ldquo;unlikely&rdquo; contrary to the public interest, expressly not a safe harbor) was published in the Federal Register December 9, effective February 8, 2027; Robinhood Derivatives&rsquo; December 8 Washington suit (No. 3:26-cv-05311, preliminary-injunction motion noted for January 5, 2027, non-sports contracts only) remains a party filing, not a ruling; on December 11 Reps. Titus and Horsford filed Congressional Review Act resolutions to overturn the CFTC rule (effectively lame-duck filings, as the CRA clock resets next session); on December 14 the Massachusetts Supreme Judicial Court upheld the preliminary injunction barring Kalshi sports contracts in Massachusetts without state sports-wagering compliance, and 24 state attorneys general sued the CFTC (S.D. Ohio) to block the rule before its effective date. <span class="why">Why it matters: a supportive federal framework now faces a congressional overturn track, state litigation and an unresolved Supreme Court preemption question, ahead of today&rsquo;s December 16 Fourth Circuit rehearing deadline (no petition filing found as of this morning), the December 18 Kentucky oral argument and the January 7&ndash;8, 2027 New York hearing.</span><br><a href="https://www.cftc.gov/media/15111/FinalRule_PredictionMarketsPublicIntDeterm120326/download">CFTC final rule (primary text)</a> <a href="https://titus.house.gov/news/documentsingle.aspx?DocumentID=5944">Rep. Titus announcement (primary)</a> <a href="https://sbcamericas.com/2026/12/11/nevada-titus-horsford-fight-cftc-rule/">SBC Americas (Horsford/CRA timing)</a> <a href="https://igaming-times.com/news/prediction-markets/robinhood-washington-injunction-non-sports-contracts">iGaming Times (W.D. Wash. filings)</a> <a href="https://www.reuters.com/world/top-massachusetts-court-bars-kalshi-allowing-sports-bets-prediction-market-2026-12-14/">Reuters (Mass. SJC, Dec 14)</a> <a href="https://ag.ny.gov/press-release/2026/attorney-general-james-sues-trump-administration-uphold-states-gambling-laws">NY Attorney General (24-state CFTC suit, primary)</a></li>
+</ul><p class="none">Also in window: November 2026 operating data (December 10) showed funded customers 28.8 million (down ~70,000 after ~270,000 required escheatments), platform assets $362.9 billion, net deposits $9.0 billion, equity notional $348 billion and event contracts 6.5 billion, against crypto notional $14.9 billion (down 48% year over year) and margin balances $19.5 billion &mdash; growth rotating to event contracts and equities. Bruce Markets ran its first continuous weekend equities session December 11, with Robinhood internal testing ahead of customer weekend trading. Kalshi&rsquo;s compliance with the December 7 New Mexico tribal-lands geofencing deadline remains publicly unconfirmed as of December 16, 7:15 AM ET.</p>
+</section>
+<section class="card" data-company="MGX">
+<h2>MGX — Metagenomi Therapeutics</h2>
+<ul>
+<li><span class="date">2026-12-14</span><br>At ASH, Metagenomi presented latest preclinical data for MGX-001, its hemophilia A gene-editing therapy: the optimal dose produced mean Factor VIII activity of 97% of normal physiological levels in non-human primates, peak activity was unchanged over a ~19-month juvenile-primate study, LNP re-dosing increased activity dose-proportionally, and GLP toxicology showed only mild, transient liver-enzyme elevations with no detectable off-target editing; the INTEGR8 Phase 1/2 trial is on track to start in H1 2027 with initial clinical data expected in H2 2027. <span class="why">Why it matters: durable, normal-range Factor VIII expression with a clean preclinical safety profile strengthens the case for its lead wholly owned program ahead of first-in-human dosing, though human efficacy remains unproven.</span><br><a href="https://www.morningstar.com/news/globe-newswire/9895749/metagenomi-therapeutics-presents-latest-preclinical-data-at-the-68th-american-society-of-hematology-annual-meeting-supporting-clinical-development-of-mgx-001-as-a-potential-one-time-therapy-for-hemophilia-a">Metagenomi release via GlobeNewswire (primary)</a></li>
+</ul><p class="none">Context: FDA cleared the MGX-001 IND on November 10 (with Q3 results: EPS &minus;$0.56; revenue $2.18 million; cash $101.7 million, runway into 2028); the November 24 Nasdaq minimum-bid-price deficiency notice has a May 24, 2027 compliance deadline, and the $7.5 million IPO investor-suit settlement (<em>Vreeland v. Metagenomi</em>, N.D. Cal.) still awaits preliminary approval (hearing March 10, 2027).</p>
+</section>
+<section class="card" data-company="PLTR">
+<h2>PLTR — Palantir</h2>
+<ul>
+<li><span class="date">2026-12-15</span><br>Zeta Global and Palantir expanded their strategic partnership to include Tealium (acquired by Zeta, closed December 8), letting Foundry customers connect Tealium real-time first-party customer data into Foundry, with planned post-training tools to fine-tune open-weight models on customer data in the Palantir Ontology; no financial terms, launch date or production customer was disclosed. <span class="why">Why it matters: it extends Palantir&rsquo;s enterprise data-ingestion channel and sovereign-model pitch, but with no terms disclosed no revenue can be sized from it.</span><br><a href="https://investors.zetaglobal.com/news/news-details/2026/Zeta-Global-and-Palantir-Expand-Strategic-Partnership-to-Include-Tealium-Advancing-Customer-Data-and-AI-Sovereignty/default.aspx">Zeta Global release (Dec 15, primary)</a></li>
+<li><span class="date">2026-12-12</span><br>President Trump signed the continuing resolution funding the government to March 19, 2027 (House 344&ndash;74 on December 9, Senate 82&ndash;14 on December 11), whose defense anomalies include $568 million for the Army&rsquo;s Maven Smart System (apportionment cap in Sec. 164 of H.R. 1520, intended to avoid contract renegotiation and disruption); the provision is faster spending authority for the existing program Palantir builds, not a new contract award. <span class="why">Why it matters: with signing confirmed, the anomaly protects near-term Maven funding continuity for Palantir&rsquo;s flagship program through March 19, 2027.</span><br><a href="https://www.usatoday.com/story/news/politics/2026/12/11/congress-avert-shutdown-governmetn-funding/93191093007/">USA TODAY (signing, Dec 12)</a> <a href="https://docs.house.gov/billsthisweek/20261207/Resolution_xml.pdf">House resolution text (primary)</a></li>
+<li><span class="date">2026-12-11</span><br>The UK National Audit Office reported that NHS England now forecasts &pound;570 million of spending on Palantir&rsquo;s Federated Data Platform by March 2029, versus a &pound;163 million original estimate for the same five-year period (about 3.5&times;), with HM Treasury approving the increase on faster-than-expected adoption; &pound;245 million of benefits were reported delivered by end-March 2026 against &pound;241 million of programme cost at that point, the contract was extended in November to March 2029 and then faces reprocurement, and the &pound;570 million excludes possible exit/transition costs; NHS England has also opened market engagement for the replacement (notice December 11, reported December 15), with a January 19, 2027 supplier briefing &mdash; preliminary engagement, not a tender or award. <span class="why">Why it matters: expected NHS spend through 2029 is far larger than originally estimated, but the audited overrun and thin benefits margin raise political and reprocurement risk for a flagship government reference customer.</span><br><a href="https://www.publictechnology.net/2026/12/15/health-and-social-care/nhs-to-share-vision-for-palantir-replacement-and-seek-supplier-input/">PublicTechnology (Dec 15)</a> <a href="https://www.wired-gov.net/wg/news.nsf/articles/NHS+makes+progress+on+integrating+digital+patient+records+but+barriers+remain+11122026162000?open">National Audit Office release (via WiredGov)</a></li>
+</ul><p class="none">Also in window: on December 11 the Department of War named Palantir, Anduril and SpaceX winners of its Autonomous Vehicle Orchestrator prize challenge (up to $100 million in awards in total; no per-company value disclosed); at AIPCon 12 on December 10 Palantir highlighted sovereign/on-premises AI (Decision Models, Apollo, Tabletop Data Center) and a Thinking Machines Lab partnership bringing Inkling models and Tinker fine-tuning to AIP with customer-owned weights (no pricing disclosed); on December 9 Oracle, Palantir, NATO DIANA and Task Force Maven announced ten DIANA innovators demonstrated AI solutions inside Maven Smart System on Oracle Cloud for NATO operational planning, with no contract value disclosed.</p>
+</section>
+<section class="card" data-company="QYLD">
+<h2>QYLD — Global X Nasdaq 100 Covered Call ETF</h2>
+<ul>
+<li><span class="date">2026-12-11</span><br>Nasdaq announced the annual Nasdaq-100 reconstitution after the close, effective before the open on December 21: Anthropic (ANT, via Fast Entry first announced December 3), General Motors, Hilton, Kimberly-Clark and Medline join; Alnylam, CoreWeave, DexCom, Microchip and Old Dominion leave. <span class="why">Why it matters: QYLD&rsquo;s underlying basket and covered-call underlying change on December 21, notably adding Anthropic, shifting the fund&rsquo;s composition and volatility profile; weights were not published in the release.</span><br><a href="https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index">Nasdaq announcement (GlobeNewswire)</a></li>
+</ul><p class="none">QYLD&rsquo;s December distribution amount had still not been declared as of December 15 (Global X lists the amount as &ldquo;-&rdquo;) (issuer-scheduled ex-date December 21, pay December 24, with a second scheduled ex-date December 30; November&rsquo;s was $0.1587, paid November 27), and no fee, strategy or index-methodology change was announced December 9&ndash;16.</p>
+</section>
+<section class="card" data-company="RVI">
+<h2>RVI — Robinhood Ventures Fund I</h2>
+<ul>
+<li><span class="date">2026-12-12&ndash;15</span><br>Reported, not confirmed by the companies: Google reportedly paused work with data-labeling startup Mercor (TechCrunch, December 12, reporting Forbes; Google declined to comment), and Forbes&rsquo; December 15 report, via five sources, linked the pause to a major late-November hack that may have reached Mercor work for Google and OpenAI; scope, duration, exposed data and revenue impact remain undisclosed. <span class="why">Why it matters: Mercor was RVI&rsquo;s second-largest position at September 30, 2026 (11.20% of net assets, $89.1 million), so a prolonged loss of a major customer or further security-driven withdrawals could affect Mercor&rsquo;s valuation and therefore RVI&rsquo;s NAV.</span><br><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/">TechCrunch (Dec 12)</a> <a href="https://dealroom.co/news/182207-mercor-hack-hit-openai-and-google-clients-froze-google-work-at-20b-start/">Dealroom, summarizing Forbes (Dec 16)</a></li>
+</ul><p class="none">No other RVI portfolio investment, NAV disclosure or portfolio-company financing event dated December 9&ndash;16 was found.</p>
+</section>
+<section class="card" data-company="SPCK">
+<h2>SPCK — SPAC and New Issue ETF</h2>
+<p class="none">No important valuation-relevant news found in the window.</p>
+<p class="none">No qualifying news in this window: SPCK&rsquo;s $0.0017 annual distribution was declared December 8 (just outside the window; ex/record December 9, paid December 10), and no further December capital-gains distribution, fee, strategy or other Tuttle announcement was found December 9&ndash;16 &mdash; so the 2026 distribution total is not yet final, against December 2025 payments totaling about $3.59. Search results for the ETF are often conflated with SpaceX stock items; those are not counted as ETF news (ticker changed to SPCK April 7, 2026).</p>
+</section>
+<section class="card" data-company="SYF">
+<h2>SYF — Synchrony Financial</h2>
+<ul>
+<li><span class="date">2026-12-10</span><br>Synchrony integrated its promotional financing into Housecall Pro&rsquo;s platform, embedding offers in contractors&rsquo; estimates and invoices across the AI field-service platform&rsquo;s more than 250,000 home service professionals (HVAC, plumbing, roofing, electrical and other residential services), with revolving credit through the Synchrony Project Card, multi-product prequalification for select Pros, decisions typically in moments and payment to Pros within two business days; no adoption, volume or financial terms were disclosed. <span class="why">Why it matters: the independent-software-vendor channel lets one integration reach tens of thousands of small contractors at once, extending Synchrony&rsquo;s Home Specialty distribution (about 57,000 existing dealer relationships) — a structural growth channel whose revenue contribution is not yet quantified.</span><br><a href="https://www.morningstar.com/news/pr-newswire/20261210ne16022/synchrony-advances-financing-for-home-repairs-and-improvements-through-housecall-pro-integration">Synchrony release (PR Newswire, primary)</a></li>
+</ul><p class="none">Synchrony&rsquo;s December 8 November statistics, Wayfair portfolio acquisition and Goldman Sachs fireside now fall just outside this window; December 13&ndash;15 coverage of resilient consumers, partner wins and double-digit 2027 EPS growth re-reports that fireside, with no new guidance.</p>
+</section>
+<section class="card" data-company="ZBRA">
+<h2>ZBRA — Zebra Technologies</h2>
+<ul>
+<li><span class="date">2026-12-09</span><br>Zebra announced that Maersk Australia has scaled its nationwide warehousing operations on Zebra&rsquo;s mobile computers, rugged scanners and printers (with implementation partner Sonar Technologies, after nearly a year of proof-of-concept testing), standardizing across 10 facilities and achieving a 25% increase in daily order picking and shipping throughput; Maersk aims to double its Australian warehouse footprint over the next two years, but no contract value, order size or follow-on commitment was disclosed. <span class="why">Why it matters: a quantified, standardized deployment at a global logistics operator is reference-customer evidence for Zebra&rsquo;s warehouse-automation value proposition and a potential expansion runway, though it is a case study rather than a disclosed new contract, so no revenue can be sized from it.</span><br><a href="https://www.businesswire.com/news/home/20261209671921/en/Maersk-Australia-Boosts-Daily-Order-Throughput-by-25-with-Zebra-Technologies">Zebra release (Business Wire, primary)</a></li>
+</ul><p class="none">Otherwise Zebra&rsquo;s latest material items remain just outside the window — CFO Nathan Winters&rsquo; November 30 indicative 2027 outlook and the December 1 HC201/HC501 healthcare computer launch — with no earnings, guidance, leadership or litigation item dated December 9&ndash;16; a December 10 DPD Germany fleet refresh (~14,000 Zebra handhelds across 79 depots, five-year IBM services contract, reported December 15) disclosed no contract value or new unit order.</p>
+</section>
+<footer>Source window: December 9&ndash;16, 2026. Items dated before December 9 were excluded, even where they were a name&rsquo;s dominant recent event. This file is replaced in full every run of the speculative news feed.</footer>
+</div>
+<script>
+  (function () {
+    var select = document.getElementById("companyFilter");
+    var search = document.getElementById("companySearch");
+    var cards = document.querySelectorAll("section.card");
+    function apply() {
+      var value = select.value;
+      var q = (search.value || "").toLowerCase();
+      cards.forEach(function (card) {
+        var byCompany = (value === "all" || card.getAttribute("data-company") === value);
+        var bySearch = (!q || card.textContent.toLowerCase().indexOf(q) !== -1);
+        card.style.display = (byCompany && bySearch) ? "" : "none";
+      });
+    }
+    select.addEventListener("change", apply);
+    search.addEventListener("input", apply);
+  })();
+</script>
+</body>
+</html>
