@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Speculative Stocks News — Valuation &amp; Future Prospects</title>
+<style>
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#f2f2f7;color:#1c1c1e;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65}
+  .home{margin:0 0 12px}
+  .home a{display:inline-block;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#fff;font-size:15px}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+  header{background:#fff;border-radius:20px;padding:22px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+  .meta{color:#6b7280;font-size:15px;margin:0}
+  .filter{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .filter label{display:block;font-weight:700;margin-bottom:8px}
+  .filter select{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #c7d9f5;border-radius:12px;background:#f4f8ff;color:#1c1c1e}
+  .note{background:#eef4ff;border:1px solid #dbe7ff;border-radius:16px;padding:16px;margin-bottom:16px;font-size:15.5px}
+  .note strong{color:#0b3d91}
+  section.card{background:#fff;border-radius:16px;padding:18px 18px 6px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h2{font-size:20px;line-height:1.3;margin:0 0 10px}
+  ul{margin:6px 0 12px;padding-left:22px}
+  li{margin:14px 0}
+  li::marker{color:#0e7a5f;font-weight:700}
+  .date{display:inline-block;background:#e6f4ea;color:#14532d;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+  .why{color:#55565a;font-size:15.5px}
+  a{color:#0b5cab;font-weight:600;text-decoration:none}
+  section.card a{display:inline-block;margin-top:8px;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#f4f8ff;font-size:15px}
+  .none{color:#6b7280;font-size:16px;margin:0 0 12px}
+  footer{color:#6b7280;font-size:13.5px;line-height:1.5;padding:8px 4px 0}
+  @media (min-width:700px){.wrap{padding:28px 20px 48px} h1{font-size:32px}}
+  @media (max-width:480px){body{font-size:17px} .wrap{padding:12px} header{padding:20px 16px} section.card{padding:16px 16px 4px} h1{font-size:26px} h2{font-size:19px}}
+  @media (prefers-color-scheme:dark){
+    body{background:#000;color:#f2f2f7}
+    header,section.card{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .meta,.none,footer{color:#9ca3af}
+    .home a{background:#1c1c1e;border-color:#2a4a73;color:#9cc3ff}
+    .filter{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .filter select{background:#12233f;border-color:#2a4a73;color:#f2f2f7}
+    .note{background:#12233f;border-color:#1e3a5f}
+    .note strong{color:#9cc3ff}
+    .date{background:#14331f;color:#a7f3c8}
+    .why{color:#b0b3b8}
+    a{color:#7fb3ff}
+    section.card a{background:#12233f;border-color:#2a4a73;color:#9cc3ff}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="home"><a href="../../index.html">&larr; Back to home</a></p>
+  <header>
+    <h1>Speculative Stocks News — Valuation &amp; Future Prospects</h1>
+    <p class="meta">Last updated: Wednesday, December 23, 2026, 7:15 AM ET </p>
+  </header>
+  <div class="note">
+    <strong>Filter:</strong> Only news that could materially affect a company’s valuation or future prospects is included — earnings/guidance, major orders, regulation, litigation, leadership, M&amp;A, capex, pricing, and moat developments. Routine price moves, lone analyst rating changes, and unverified rumors are excluded. SEC filings are not used as a news source here. Window: December 16&ndash;23, 2026. This is information only, not a recommendation, and no trades are placed. PLTR is covered here only, after being moved out of the original news list on October 24, 2026.
+  </div>
+<div class="filter">
+  <label for="companyFilter">Choose a company</label>
+  <select id="companyFilter" aria-label="Choose a company">
+    <option value="all">All companies</option>
+    <option value="ARM">ARM — Arm Holdings</option>
+    <option value="BABA">BABA — Alibaba</option>
+    <option value="CMDB">CMDB — Costamare Bulkers</option>
+    <option value="CMRE">CMRE — Costamare</option>
+    <option value="CRSP">CRSP — CRISPR Therapeutics</option>
+    <option value="CZMWY">CZMWY — Carl Zeiss Meditec ADR</option>
+    <option value="HOOD">HOOD — Robinhood Markets</option>
+    <option value="MGX">MGX — Metagenomi Therapeutics</option>
+    <option value="PLTR">PLTR — Palantir</option>
+    <option value="QYLD">QYLD — Global X Nasdaq 100 Covered Call ETF</option>
+    <option value="RVI">RVI — Robinhood Ventures Fund I</option>
+    <option value="SPCK">SPCK — SPAC and New Issue ETF</option>
+    <option value="SYF">SYF — Synchrony Financial</option>
+    <option value="ZBRA">ZBRA — Zebra Technologies</option>
+  </select>
+  <label for="companySearch">Search</label>
+  <input id="companySearch" type="search" placeholder="Search news, e.g. earnings, merger, pricing" aria-label="Search news" />
+</div>
+    <section class="card" data-company="ARM">
+<h2>ARM — Arm Holdings</h2>
+<ul>
+<li><span class="date">2026-12-22</span><br>The European Commission said December 22 the EU is ready to act to protect its interests after Congress approved the MATCH Act, will engage the U.S. administration and Congress to avoid damage to EU&ndash;US trade, and Trade Commissioner Maros Sefcovic is expected in Washington in January. <span class="why">Why it matters: an EU response could widen the dispute beyond China chip curbs into allied equipment trade, adding uncertainty for Arm&rsquo;s European ecosystem, though no EU measure has been announced.</span><br><a href="https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/">Reuters (Dec 22)</a></li>
+<li><span class="date">2026-12-21</span><br>The U.S. House passed the export-control package (S. 6088, including the MATCH, AI Overwatch and Chip Security provisions) 331&ndash;0 on December 21, after unanimous Senate passage early December 20, sending it to President Trump; it is not law yet and no Arm-specific provision was named. <span class="why">Why it matters: enactment would further restrict advanced-chip sales and allied equipment exports to China, indirectly pressuring Arm licensees&rsquo; China/AI-chip volumes and hence licensing and royalty prospects, though MATCH targets equipment rather than Arm IP.</span><br><a href="https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/">Reuters (House passage, reported Dec 22)</a></li>
+<li><span class="date">2026-12-16</span><br>Arm and Anthropic said Arm is a leading co-developer of Anthropic&rsquo;s Model Hardware Standard (MHS), extending the research-preview standard for AI agents operating physical equipment from lab instruments to networked fleets of robots, factory equipment and low-power sensors; Arm contributed its Device Connect framework (device descriptions, network discovery/coordination, owner-set security controls), partners named include AWS, Infineon, NXP, Oracle and Universal Robots, an open-source release is planned with no date, Arm expects to share more in H1 2027, and no financial terms were disclosed. <span class="why">Why it matters: a shared physical-AI standard built around Arm&rsquo;s framework could deepen its ecosystem position in robotics/industrial silicon, but it is a research preview with no disclosed revenue attached.</span><br><a href="https://stockanalysis.com/news/anthropic-arm-ai-agents-devices-standard/">StockAnalysis, citing Anthropic and Arm announcements (Dec 16)</a></li>
+</ul>
+</section>
+<section class="card" data-company="BABA">
+<h2>BABA — Alibaba</h2>
+<ul>
+<li><span class="date">2026-12-22</span><br>Reuters reported December 22 that ByteDance, Alibaba and Tencent are among customers committed to buy more than 2 million Intel Crescent Island AI chips combined, potentially $16&ndash;22 billion at $8,000&ndash;$11,000 each, as Nvidia&rsquo;s export-compliant RTX Pro 5500 shipments to China are suspended &mdash; but no firm orders have been placed, individual allocations are undisclosed, mass production is expected in Q2 2027, and the companies did not respond to Reuters. <span class="why">Why it matters: a potential large AI-capex and compute-supply channel for Alibaba Cloud if commitments convert to orders, with execution and export-control risk, including whether the pending S. 6088 package affects Crescent Island exports.</span><br><a href="https://www.ajot.com/news/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters">Reuters via AJOT (Dec 22)</a></li>
+<li><span class="date">2026-12-22</span><br>Bloomberg reported the Commerce Department is finalizing a rule to bar Chinese firms from remotely accessing AI compute in U.S. data centers: the draft, &ldquo;Restricting Foreign Country of Concern Access to US Data Centers,&rdquo; was submitted for White House review December 16, Secretary Lutnick told senators it should come out within a couple of weeks, and Alibaba and Tencent were named in Sen. Cotton&rsquo;s pressure to close the Virginia/Silicon Valley cloud route; the text is unpublished and not in force, and the congressional export package does not directly address U.S.-data-center access. <span class="why">Why it matters: it would close a remote-access workaround separate from the chip-export bill, raising Alibaba&rsquo;s AI compute-access risk.</span><br><a href="https://businessmirror.com.ph/2026/12/23/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access/">Bloomberg via BusinessMirror (reported Dec 22)</a></li>
+<li><span class="date">2026-12-17</span><br>Alibaba&rsquo;s Model-as-a-Service annualised recurring revenue exceeded RMB 30 billion, reaching its fiscal-year-end March 2027 target three months early, after HappyWan&rsquo;s launch lifted daily video-model revenue by 250% within a week. <span class="why">Why it matters: it gives a concrete run-rate measure of AI-model monetisation, though ARR is annualised rather than recognised full-year revenue.</span><br><a href="https://longbridge.com/en/news/309028662">Longbridge (Dec 17)</a></li>
+</ul>
+</section>
+<section class="card" data-company="CMDB">
+<h2>CMDB — Costamare Bulkers</h2>
+<p class="none">No important valuation-relevant news found in the window.</p>
+<p class="none">No qualifying news in this window: Costamare Bulkers&rsquo; latest company release remains its November 12 third-quarter report, outside the window (voyage revenue $131.5 million; GAAP net income $16.6 million / $0.68; adjusted net income $12.4 million / $0.51; total liquidity $358.2 million; owned-fleet utilization 94.8%), with $133 million of new loan facilities signed to refinance all existing debt and extend maturities to late 2031 / early 2032. No refinancing completion, charter, vessel transaction or leadership item dated December 15&ndash;22 was found.</p>
+</section>
+<section class="card" data-company="CMRE">
+<h2>CMRE — Costamare</h2>
+<p class="none">No important valuation-relevant news found in the window.</p>
+<p class="none">No qualifying news in this window: Costamare&rsquo;s investor-relations list still ends at its October 28 third-quarter report (adjusted net income $89.4 million / $0.74; voyage revenue $212.1 million; about $6.0 billion of contracted revenues), and no vessel delivery, financing drawdown, charter, dividend declaration or leadership item was announced December 15&ndash;22. December 10 coverage was third-quarter 13F holdings disclosures only, which do not meet the materiality filter.</p>
+</section>
+<section class="card" data-company="CRSP">
+<h2>CRSP — CRISPR Therapeutics</h2>
+<p class="none">No qualifying news in the window.</p>
+</section>
+<section class="card" data-company="CZMWY">
+<h2>CZMWY — Carl Zeiss Meditec ADR</h2>
+<p class="none">No important valuation-relevant news found in the window.</p>
+<p class="none">No qualifying news in this window: Carl Zeiss Meditec&rsquo;s fiscal 2025/26 results and fiscal 2026/27 guidance were reported December 10, just outside the December 15&ndash;22 window, and no new material item dated in the window was found.</p>
+</section>
+<section class="card" data-company="HOOD">
+<h2>HOOD — Robinhood Markets</h2>
+<ul>
+<li><span class="date">2026-12-22</span><br>The Supreme Court on December 22 distributed the New Jersey (No. 26-299), Robinhood Derivatives v. Dreitzer (No. 26-338) and Crypto.com (No. 26-344) petitions for its January 8, 2027 conference, after Robinhood&rsquo;s December 21 reply urged the Court to grant review now rather than hold the cases now that the CFTC event-contract rule has issued; a conference is not a grant or a decision, and results usually appear on the following Monday&rsquo;s order list (January 11). <span class="why">Why it matters: this is the settler for whether federal commodities law preempts state gambling rules for the sports event contracts Robinhood distributes.</span><br><a href="https://predictionmarketsworld.com/en-us/news/supreme-court-january-8-conference-three-petitions-41-attorneys-general-seventh-circuit-december-2026/">Prediction Markets World, reporting SCOTUS docket entries (Dec 22)</a></li>
+<li><span class="date">2026-12-18</span><br>Robinhood opened its dedicated AI trading accounts to connections from ChatGPT, Grok Bot and Muse, disclosing more than 250,000 such accounts (up from 150,000 in late September) and more than 100 million daily agent requests to its tools, more than triple the figure disclosed less than three months earlier; no revenue contribution was disclosed. <span class="why">Why it matters: it expands a potentially differentiating distribution and trading channel with rapid adoption at a time when crypto volumes have cooled, though monetisation remains unquantified.</span><br><a href="https://www.barrons.com/articles/robinhood-stock-ai-chatbot-trading-crypto-935760c4">Barron&rsquo;s (Dec 18)</a></li>
+<li><span class="date">2026-12-18</span><br>Crypto.com Derivatives North America filed its Supreme Court reply brief in No. 26-344 (v. Nevada) urging the Court to grant review now in the Nevada prediction-markets case &mdash; rejecting Kalshi&rsquo;s December 7 delay position &mdash; hold the other petitions, or alternatively call for the Solicitor General&rsquo;s views or grant-vacate-remand in light of CFTC rulemaking; no grant or conference date had issued as of December 20. (Missed by the Dec 19&ndash;20 feeds, carried on event date.) <span class="why">Why it matters: Crypto.com is one of Robinhood&rsquo;s event-contract venues, and both sides now favour immediate review, raising the chance the federal-preemption question governing sports-contract availability is taken up sooner.</span><br><a href="https://crypto.news/crypto-com-kalshi-supreme-court-prediction-markets/">crypto.news (Dec 18)</a> <a href="https://www.supremecourt.gov/DocketPDF/26/26-344/438055/20261218113357358_CDNA%20v.%20Nevada%20-%20Cert-Stage%20Reply%20Brief%20FILE.pdf">Reply brief, No. 26-344 (primary)</a></li>
+</ul>
+</section>
+<section class="card" data-company="MGX">
+<h2>MGX — Metagenomi Therapeutics</h2>
+<p>No qualifying news in this window: Metagenomi&rsquo;s MGX-001 ASH presentation was December 14, just outside the December 15&ndash;22 window, and no further qualifying item was found; a December 21 re-report of its 25% workforce reduction and CEO change dates to November 2025 and was excluded as a re-report.</p>
+</section>
+<section class="card" data-company="PLTR">
+<h2>PLTR — Palantir</h2>
+<ul>
+<li><span class="date">2026-12-23</span><br>Reported: Bloomberg reported December 23 that Germany included no U.S. companies in a review of more than 30 military AI software providers and other NATO countries are resisting Palantir over data-sovereignty concerns, with France developing sovereign alternatives and previously announcing plans to replace Palantir in an intelligence contract with domestic provider ChapsVision; Poland&rsquo;s $300 million Maven deal is the exception. <span class="why">Why it matters: allied resistance caps the European defence expansion narrative despite wins such as Poland and the pending Lithuania decision.</span><br><a href="https://stocktwits.com/news-articles/markets/equity/pltr-stock-nears-record-high-palantir-s-european-ai-ambitions-reportedly-face-a-trust-test/cNdKKKBRaee">Stocktwits, summarizing Bloomberg (Dec 23)</a></li>
+<li><span class="date">2026-12-21</span><br>Reported: in Palantir&rsquo;s year-end employee address, reported December 21, CEO Alex Karp said customer contract length is shortening (&ldquo;pay us a lot of money and re-up when you see it&rdquo;) and the company will run with &ldquo;roughly the same number of people&rdquo;; no quantified contract-length, TCV or guidance figures were given. <span class="why">Why it matters: shorter terms trade revenue visibility for prove-it adoption and renewal-driven expansion, while flat headcount would imply operating leverage if revenue keeps growing &mdash; management commentary, not a confirmed change in reported metrics.</span><br><a href="https://stocktwits.com/news-articles/markets/equity/pltr-stock-rises-premarket-palantir-ceo-alex-karp-signals-shorter-contracts/cNdQ2tzRa3l">Stocktwits (Dec 21)</a></li>
+<li><span class="date">2026-12-16</span><br>Lithuanian defence officials told parliament&rsquo;s Audit Committee that no technologically suitable, NATO-accredited alternative to Palantir&rsquo;s Maven Smart System exists today; the Public Procurement Office had cleared single-supplier negotiations on December 11, with an invitation for Palantir&rsquo;s commercial offer being prepared &mdash; the often-cited ~&euro;200 million over 5&ndash;7 years is hypothetical, based on other countries&rsquo; contracts, and Lithuania initially plans a three-year purchase. <span class="why">Why it matters: a signed Maven deal would add a sizable European defence customer and potential Baltic follow-on, but price, term and final approval remain unresolved.</span><br><a href="https://foundrynews.org/posts/palantirs-200-million-lithuanian-army-ai-system-nears-final-decision">Foundry News, reporting LRT/BNS/ELTA (Dec 16)</a></li>
+</ul>
+</section>
+<section class="card" data-company="QYLD">
+<h2>QYLD — Global X Nasdaq 100 Covered Call ETF</h2>
+<ul>
+<li><span class="date">2026-12-18</span><br>Global X&rsquo;s fund page as of December 18 posts QYLD&rsquo;s December distribution at $0.17 per share rounded (exact amount $0.1714 per share), ex/record December 21 and payable December 24, with a further December 30 record date (payable January 5, 2027) still showing no amount; the distribution rate is shown as 10.91%. The Nasdaq-100 annual reconstitution also took effect before the open on December 21 (Anthropic, General Motors, Hilton, Kimberly-Clark and Medline join; Alnylam, CoreWeave, DexCom, Microchip and Old Dominion leave), changing QYLD&rsquo;s underlying basket and covered-call underlying. <span class="why">Why it matters: the posted amount confirms the December payout, up from November&rsquo;s $0.1587, and the reconstitution shifts the fund&rsquo;s composition and volatility profile from December 21.</span><br><a href="https://www.globalxetfs.com/funds/qyld">Global X QYLD page, as of Dec 18 (primary)</a> <a href="https://www.dividendmax.com/united-states/nasdaq/exchange-traded-funds/global-x-funds-global-x-nasdaq-100-covered-call-etf/dividends">DividendMax (exact $0.1714)</a></li>
+</ul>
+</section>
+<section class="card" data-company="RVI">
+<h2>RVI — Robinhood Ventures Fund I</h2>
+<ul>
+<li><span class="date">2026-12-17</span><br>Mercor CEO Brendan Foody publicly confirmed that a security incident affected limited parts of its infrastructure and that Mercor worked with a few customers to temporarily pause a small subset of projects during security reviews, with most expected to resume as early as that week; Mercor declined to say what data was compromised or whether any customer permanently ended its relationship. <span class="why">Why it matters: this confirms the reported customer disruption at an RVI holding while leaving customer retention and revenue impact unresolved.</span><br><a href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/">TechCrunch (Dec 17)</a></li>
+<li><span class="date">2026-12-16</span><br>Ramp, an RVI portfolio company, announced a $3 billion primary financing at a $78 billion valuation led by Coatue, expecting to end 2026 with over $2.5 billion of annualized revenue, more than doubling year over year. (Missed by earlier feeds; carried on its event date.) <span class="why">Why it matters: a fresh priced round, up from $60 billion in October, supports a higher private-market mark for that RVI holding, though it does not by itself establish RVI&rsquo;s next reported NAV.</span><br><a href="https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html">Ramp via PR Newswire (Dec 16, primary)</a></li>
+<li><span class="date">2026-12-16</span><br>Databricks announced $4 billion of strategic funding at a $236 billion valuation after crossing an $8 billion revenue run-rate, growing more than 70% year over year; Robinhood subsequently described Databricks as RVI&rsquo;s largest holding. <span class="why">Why it matters: the financing provides a higher private-market valuation mark for a major RVI holding, though it does not by itself establish RVI&rsquo;s next reported NAV.</span><br><a href="https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year">Databricks (Dec 16)</a> <a href="https://bsky.app/profile/robinhood.extwitter.link/post/3n4vldchqto2l">Robinhood post</a></li>
+</ul>
+</section>
+<section class="card" data-company="SPCK">
+<h2>SPCK — SPAC and New Issue ETF</h2>
+<p class="none">No important valuation-relevant news found in the window.</p>
+<p class="none">No qualifying news in this window: SPCK&rsquo;s $0.00172 annual distribution was declared December 8 (just outside the window; ex/record December 9, paid December 10), and no further December capital-gains distribution, fee, strategy or other Tuttle announcement was found December 15&ndash;22 &mdash; so the 2026 distribution total is not yet final, against December 2025 payments totaling about $3.59. Search results for the ETF are often conflated with SpaceX stock items; those are not counted as ETF news (ticker changed to SPCK April 7, 2026).</p>
+</section>
+<section class="card" data-company="SYF">
+<h2>SYF — Synchrony Financial</h2>
+<ul>
+<li><span class="date">2026-12-18</span><br>Sen. Elizabeth Warren, poised to chair the Senate Banking Committee next year, told Punchbowl News she is eyeing a 10% credit-card rate cap, saying caps would save families &ldquo;tens of billions of dollars&rdquo;; the same report notes Sen. Hawley&rsquo;s December 17 op-ed urging Congress to enact President Trump&rsquo;s proposed 10% cap and Sen. Cotton&rsquo;s opposing op-ed calling the push &ldquo;misguided&rdquo; &mdash; no cap is law and no bill has advanced. <span class="why">Why it matters: the incoming Banking chair publicly aligning with Hawley and Trump raises the legislative probability of a cap that, against Synchrony&rsquo;s 22.31% Q3 annualized card loan yield, would directly compress its core lending economics, though significant Republican and industry resistance remains.</span><br><a href="https://moneywise.com/news/top-stories/elizabeth-warren-credit-card-interest-rate-cap">Moneywise, reporting Punchbowl News (Dec 18)</a> <a href="https://www.hawley.senate.gov/hawley-op-ed-republican-leaders-need-to-change-course/">Hawley Senate office, op-ed text (Dec 17)</a></li>
+<li><span class="date">2026-12-16</span><br>Sen. Hawley said December 16 he would accept a one-year 10% credit-card rate cap if that is what Congress can pass, shorter than the Sanders&ndash;Hawley S. 381 cap to January 1, 2031, which has not left the Senate Banking Committee; Sen. Warren, in line to chair that committee in January 2027, has backed a cap and President Trump said November 21 he would work with Democrats on one &mdash; no cap is law and no bill has advanced. <span class="why">Why it matters: Synchrony&rsquo;s Q3 annualized card loan yield was 22.31%, so an enacted 10% cap would directly compress its core lending economics; December 16 moved the politics, not the law.</span><br><a href="https://www.griffonnews.com/news/nation/hawley-congress-is-dumb-not-to-have-capped-credit-card-rates/article_1a22218d-0b1c-5d3b-b14a-e78d6efbd992.html">Center Square via Griffon News (Dec 16)</a> <a href="https://www.zacks.com/stock/news/3046207/credit-card-rate-cap-3-financial-stocks-facing-the-biggest-risk">Zacks (SYF yield, Dec 16)</a></li>
+</ul>
+</section>
+<section class="card" data-company="ZBRA">
+<h2>ZBRA — Zebra Technologies</h2>
+<ul>
+</ul><p class="none">No important valuation-relevant news found in the window.</p><p class="none">Zebra&rsquo;s December 9 Maersk Australia deployment case study now falls just outside the window; its latest other material items also remain outside it — CFO Nathan Winters&rsquo; November 30 indicative 2027 outlook and the December 1 HC201/HC501 healthcare computer launch — with no earnings, guidance, leadership or litigation item dated December 15&ndash;22; a December 10 DPD Germany fleet refresh (~14,000 Zebra handhelds across 79 depots, five-year IBM services contract, reported December 15) disclosed no contract value or new unit order.</p>
+</section>
+<footer>Source window: December 16&ndash;23, 2026. Items dated before December 14 were excluded, even where they were a name&rsquo;s dominant recent event. This file is replaced in full every run of the speculative news feed.</footer>
+</div>
+<script>
+  (function () {
+    var select = document.getElementById("companyFilter");
+    var search = document.getElementById("companySearch");
+    var cards = document.querySelectorAll("section.card");
+    function apply() {
+      var value = select.value;
+      var q = (search.value || "").toLowerCase();
+      cards.forEach(function (card) {
+        var byCompany = (value === "all" || card.getAttribute("data-company") === value);
+        var bySearch = (!q || card.textContent.toLowerCase().indexOf(q) !== -1);
+        card.style.display = (byCompany && bySearch) ? "" : "none";
+      });
+    }
+    select.addEventListener("change", apply);
+    search.addEventListener("input", apply);
+  })();
+</script>
+</body>
+</html>

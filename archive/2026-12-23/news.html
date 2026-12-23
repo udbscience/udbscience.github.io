@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Company News — Valuation &amp; Future Prospects</title>
+<style>  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#f2f2f7;color:#1c1c1e;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+  header{background:#fff;border-radius:20px;padding:22px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+  .meta{color:#6b7280;font-size:15px;margin:0}
+  .home{margin:0 0 12px}
+  .home a{display:inline-block;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#fff;font-size:15px}
+  a.card{display:block;background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08);color:#1c1c1e;text-decoration:none}
+  a.card strong{display:block;font-size:20px;color:#0b5cab}
+  a.card span{color:#6b7280;font-size:15.5px}
+  section.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h2{font-size:20px;line-height:1.3;margin:0 0 10px}
+  ul{margin:6px 0 12px;padding-left:22px}
+  li{margin:10px 0}
+  .date{display:inline-block;background:#e6f4ea;color:#14532d;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+  .why{color:#55565a;font-size:15.5px}
+  .none{color:#6b7280;font-size:16px;margin:0 0 12px}
+  a{color:#0b5cab;font-weight:600;text-decoration:none}
+  section.card a{display:inline-block;margin-top:8px;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#f4f8ff;font-size:15px}
+  .filter{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .filter label{display:block;font-weight:700;margin-bottom:8px}
+  .filter select,.filter input{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #c7d9f5;border-radius:12px;background:#f4f8ff;color:#1c1c1e;margin-bottom:10px}
+  .note{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  footer{color:#6b7280;font-size:13.5px;line-height:1.5;padding:8px 4px 0}
+  @media (min-width:700px){.wrap{padding:28px 20px 48px} h1{font-size:32px}}
+  @media (max-width:480px){body{font-size:17px} .wrap{padding:12px} header{padding:20px 16px} section.card{padding:16px} h1{font-size:26px} h2{font-size:19px}}
+  @media (prefers-color-scheme:dark){
+    body{background:#000;color:#f2f2f7}
+    header,section.card,a.card,.filter,.note{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .meta,a.card span,footer,.none{color:#9ca3af}
+    .home a{background:#1c1c1e;border-color:#2a4a73;color:#9cc3ff}
+    .filter select,.filter input{background:#12233f;border-color:#2a4a73;color:#f2f2f7}
+    .date{background:#14331f;color:#a7f3c8}
+    .why{color:#b0b3b8}
+    a{color:#7fb3ff}
+    section.card a{background:#12233f;border-color:#2a4a73;color:#9cc3ff}
+    a.card strong{color:#9cc3ff}
+  }</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="home"><a href="../../index.html">&larr; Back to home</a></p>
+    <header>
+    <h1>Company News — Valuation &amp; Future Prospects</h1>
+    <p class="meta">Last updated: Wednesday, December 23, 2026, 7:00 AM ET &middot; News list: 17 companies &middot; Window: December 16&ndash;December 23, 2026</p>
+  </header>
+  <div class="note">
+    <strong>Filter:</strong> Only news that could materially affect a company's valuation or future prospects is included — earnings/guidance, major orders, regulation, litigation, leadership, M&amp;A, capex, pricing, and moat developments. Routine price moves, lone analyst rating changes, and unverified rumors are excluded. SEC filings are covered separately in the daily feed and are not used as a news source here. This is information only, not a recommendation, and no trades are placed.
+  </div>
+  <div class="filter">
+  <label for="companyFilter">Choose a company</label>
+  <select id="companyFilter" aria-label="Choose a company">
+    <option value="all">All companies</option>
+    <option value="upcoming">Upcoming in the next week</option>
+    <option value="AAPL">AAPL — Apple</option>
+    <option value="AMZN">AMZN — Amazon</option>
+    <option value="ASML">ASML — ASML Holding</option>
+    <option value="AWK">AWK — American Water Works</option>
+    <option value="BR">BR — Broadridge</option>
+    <option value="BRK-A">BRK-A — Berkshire Hathaway</option>
+    <option value="FCX">FCX — Freeport-McMoRan</option>
+    <option value="FISV">FISV — Fiserv</option>
+    <option value="FNMA">FNMA — Fannie Mae</option>
+    <option value="GEV">GEV — GE Vernova</option>
+    <option value="GOOGL">GOOGL — Alphabet</option>
+    <option value="ITOCY">ITOCY — Itochu ADR</option>
+    <option value="JNJ">JNJ — Johnson & Johnson</option>
+    <option value="MP">MP — MP Materials</option>
+    <option value="NFLX">NFLX — Netflix</option>
+    <option value="UNP">UNP — Union Pacific</option>
+    <option value="WMT">WMT — Walmart</option>
+  </select>
+  <label for="companySearch">Search</label>
+  <input id="companySearch" type="search" placeholder="Search news, e.g. earnings, merger, pricing" aria-label="Search news" />
+</div>
+<section class="card" data-company="upcoming">
+    <h2>Upcoming in the next week</h2>
+    <ul>
+        <li><span class="date">Wed, Dec 23, 2026</span> &mdash; Union Pacific&ndash;Norfolk Southern STB discovery conference in FD 36873 (date only; time not verified).</li>
+        <li><span class="date">Thu&ndash;Fri, Dec 24&ndash;25, 2026</span> &mdash; U.S. markets close early at 1:00 PM ET on Dec 24 and are closed Dec 25 for Christmas. No tracked name reports earnings Dec 23&ndash;30 in the calendars checked.</li>
+        <li><span class="date">Mon, Dec 28, 2026</span> &mdash; UNP/NS responsive applicants&rsquo; service-certification deadline in FD 36873.</li>
+        <li><span class="date">Pending</span> &mdash; Presidential decision on S. 6088 (MATCH Act package); Trump said &ldquo;we&rsquo;ll see&rdquo; on Dec 22 — the ASML settler.</li>
+    </ul>
+  </section>
+  <section class="card" data-company="AAPL">
+    <h2>AAPL — Apple</h2>
+    <ul><li><span class="date">2026-12-19</span> — Reported: Apple posted a Korea Media and Communications Commission corrective-order notice, dated Dec. 19, at the top of its South Korean App Store, following the Oct. 28 order and ₩20.81 billion fine over forced payment methods, delayed app reviews and discriminatory commissions; Apple still lists a 26% third-party-payment commission and announced no change. <span class="why">Why it matters: implementation of an existing order, not a new sanction, but continued non-change keeps Korean App Store payment/commission risk live.</span> <a href="https://maccus.fr/en/apple-app-store-korea-notice/">Maccus, citing News1/Newsis (Dec 19)</a></li><li><span class="date">2026-12-17</span> — U.S. District Judge Maryellen Noreika set aside TOT Power Control&rsquo;s $110,734,008 patent jury award against Apple, replacing it with $1 nominal damages plus $1 supplemental damages and denying ongoing royalties and interest, while leaving the infringement/validity findings intact. (Missed by the Dec 18&ndash;19 feeds; carried on its event date.) <span class="why">Why it matters: it removes a nine-figure liability and royalty overhang, though TOT can appeal and the amount was immaterial to Apple.</span> <a href="https://www.ded.uscourts.gov/sites/ded/files/opinions/21-1302_5.pdf">U.S. District Court, D. Del. opinion (Dec 17)</a></li><li><span class="date">2026-12-16</span> — Apple and Micron announced strategic agreements with about $8.5 billion in direct financial commitments for purchases of LPDDR5X memory from Micron&rsquo;s Manassas, Virginia fab, co-developed for Apple&rsquo;s in-house 5G cellular modems (Micron 1&alpha; process, described as the first U.S. LPDDR5X production); production is expected to begin in 2028 and continue beyond 2030, Micron will invest more than $1 billion expanding Manassas (Virginia total above $3.5 billion), and the period the $8.5 billion covers was not disclosed. <span class="why">Why it matters: a long-dated, U.S.-sited supply commitment for modem memory supports the in-house silicon program and tariff/supply-chain insulation, but it does not ease near-term consumer-memory constraints or the December-quarter 45&ndash;46% gross-margin guide.</span> <a href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/">Apple / Micron (Dec 16)</a> <a href="https://www.reuters.com/business/retail-consumer/micron-apple-sign-85-billion-deal-us-made-memory-chips-2026-12-16/">Reuters (Dec 16)</a></li></ul>
+  </section>
+  <section class="card" data-company="AMZN">
+    <h2>AMZN — Amazon</h2>
+    <ul><li><span class="date">2026-12-21</span> — Amazon, Vistra and X-energy announced agreements to assess a 12-unit Xe-100 small-modular-reactor plant (960 MW) at Vistra&rsquo;s Beaver Valley site in Pennsylvania, with Amazon funding development and taking a long-term purchase agreement if feasible; separately Amazon signed a 20-year power purchase agreement for Beaver Valley&rsquo;s existing ~1,872 MW, starting Jan. 1, 2027 and ramping by 2029. <span class="why">Why it matters: this confirms and firms the Dec. 18 reported plan into contracted baseload power for AWS growth, while the new-reactor piece remains feasibility-stage with no cost or in-service date disclosed.</span> <a href="https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_ex99-1.htm">Vistra release (Dec 21)</a></li><li><span class="date">2026-12-21</span> — Amazon signed a deal letting Instinct&rsquo;s AI assistant recommend Amazon products to U.S. users over iMessage/RCS via Alexa for Shopping (Shopping MCP, no account linking), with checkout kept on Amazon&rsquo;s site/app and sponsored products able to appear; terms were not disclosed. (Missed by the Dec 22 feed; carried on its event date.) <span class="why">Why it matters: Amazon&rsquo;s first approved outside-agent shopping integration sets a blueprint that keeps checkout, customer data and ads inside Amazon while opening discovery to agentic commerce.</span> <a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/">TechCrunch (Dec 21)</a></li><li><span class="date">2026-12-18</span> — Amazon signed an agreement for Zipline to provide drone delivery, predominantly for Amazon Now 30-minute service from smaller sites, beginning in 2027; locations and financial terms were not disclosed. (Missed by the Dec 19 feed; carried on its event date.) <span class="why">Why it matters: it adds outside ultrafast-delivery capacity beyond Prime Air and supports the quick-commerce push, with scale still unquantified.</span> <a href="https://www.aboutamazon.com/news/retail/amazon-zipline-drone-delivery-agreement">About Amazon (Dec 18)</a></li></ul>
+  </section>
+  <section class="card" data-company="ASML">
+    <h2>ASML — ASML Holding</h2>
+    <ul><li><span class="date">2026-12-22</span> — President Trump would not commit to signing S. 6088, answering &ldquo;We&rsquo;ll see&rdquo; / &ldquo;I&rsquo;m looking at it now. I just got it,&rdquo; and told the WSJ the bill could drive chip stocks down substantially; ASML said the vote alone changes nothing operationally but enactment could impair its China servicing obligations, put IP at risk and disrupt supply chains, while China&rsquo;s Commerce Ministry warned of countermeasures. <span class="why">Why it matters: presidential hesitation lowers near-term enactment certainty versus the 331&ndash;0 vote, but the bill is still one signature from starting the MATCH alignment clock on China DUV sales/servicing (China about 20% of sales).</span> <a href="https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/">Reuters (Dec 22)</a></li><li><span class="date">2026-12-21</span> — The U.S. House passed the Export Controls Modernization Act (S. 6088), including the MATCH Act provisions, 331&ndash;0, sending the Senate-passed package to President Trump; MATCH would force allies including the Netherlands to restrict more chipmaking-equipment sales and maintenance to China, including ASML immersion DUV tools, or face unilateral U.S. restrictions. <span class="why">Why it matters: only a signature now separates ASML&rsquo;s China DUV sales and servicing (China about 20% of sales) from a statutory alignment clock; it is not law yet and the White House had not said whether Trump will sign.</span> <a href="https://insidetelecom.com/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump/">Reuters via Inside Telecom (Dec 21)</a></li><li><span class="date">2026-12-20</span> — The U.S. Senate passed export-control legislation unanimously early Sunday, incorporating versions of the AI Overwatch, Chip Security and MATCH Acts; the MATCH provisions would pressure allies to restrict sales and maintenance of advanced chipmaking equipment, including ASML&rsquo;s DUV immersion tools, and the House is set to consider the package Monday, Dec. 21. <span class="why">Why it matters: this supersedes the Dec. 15&ndash;18 timing-relief framing — MATCH is one House vote (and a signature, on identical text) from law, putting ASML&rsquo;s China DUV sales and servicing (China is about 20% of sales) on a statutory clock; it is not law yet.</span> <a href="https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/">Reuters (Dec 20)</a></li></ul>
+  </section>
+  <section class="card" data-company="AWK">
+    <h2>AWK — American Water Works</h2>
+    <ul><li><span class="date">2026-12-16</span> — American Water and Essential Utilities said the New Jersey Board of Public Utilities issued an order approving their all-stock merger, the fifth favorable regulatory action (after Kentucky, Ohio, Virginia and Illinois); settlement agreements in Pennsylvania, North Carolina and Texas still need commission approval, and closing is still expected by the end of Q1 2027. <span class="why">Why it matters: home-state approval removes one of the remaining gates to a combined company serving 4.7M+ water/wastewater and 740k+ gas connections, with Pennsylvania now the largest open approval.</span> <a href="https://www.morningstar.com/news/pr-newswire/20261216la22382/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-nj-board-of-public-utilities">PR Newswire (Dec 16)</a></li></ul>
+  </section>
+  <section class="card" data-company="BR">
+    <h2>BR — Broadridge</h2>
+    <ul><li><span class="date">2026-12-18</span> — SEC Division of Corporation Finance staff issued a no-action letter stating it will not recommend enforcement if issuers in Equiniti&rsquo;s tokenization program reformat eligible securities between traditional and tokenized form without Securities Act registration, based on representations that rights, security and holder are unchanged; Equiniti/Bullish plan a Digital Share Bridge in early 2027. (Missed by the Dec 19 feed; carried on its event date.) <span class="why">Why it matters: it removes a registration bottleneck for the issuer-sponsored tokenized-share model Broadridge is building governance services for, while giving rival transfer agent Equiniti a first-mover conversion facility.</span> <a href="https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826">SEC no-action letter (Dec 18)</a></li></ul>
+  </section>
+  <section class="card" data-company="BRK-A">
+    <h2>BRK-A — Berkshire Hathaway</h2>
+    <ul><li><span class="date">2026-12-21</span> — Warren Buffett&rsquo;s estate reported that Susan, Howard and Peter Buffett were appointed Dec. 14 as personal corepresentatives administering his 182,140 Class A and 1,162 Class B shares (29.6% of voting power, 12.9% economic interest), and must act jointly in voting and disposing of the shares during administration unless the will provides otherwise. <span class="why">Why it matters: Berkshire&rsquo;s largest voting block now moves only with all three siblings&rsquo; agreement through probate and eventual charitable distribution — governance continuity, with a long disposition overhang rather than any operating change.</span> <a href="https://www.bullished.co/buffett-estate-controls-29-6-of-berkshire-votes-his-children-must-act-jointly-13c8b698/">Bullished (Dec 21)</a></li></ul>
+  </section>
+  <section class="card" data-company="FCX">
+    <h2>FCX — Freeport-McMoRan</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="FISV">
+    <h2>FISV — Fiserv</h2>
+    <ul><li><span class="date">2026-12-18</span> — Fiserv launched a Post-Quantum Security Practice for banks and credit unions, initially for existing clients, combining partner-delivered vulnerability assessments, infrastructure upgrades, testing and AI remediation tools; partner, pricing and timing details were deferred to early 2027. <span class="why">Why it matters: it extends Fiserv&rsquo;s security/modernization attach opportunity beyond its own platforms, but with no quantified revenue it does not by itself move the earnings-trough, organic-growth or margin overturn tests.</span> <a href="https://www.globenewswire.com/news-release/2026/12/18/3424397/0/en/fiserv-takes-on-quantum-cyber-threat-with-new-security-practice.html">Fiserv / GlobeNewswire (Dec 18)</a></li><li><span class="date">2026-12-16</span> — Fiserv and American Express expanded their partnership: Amex is the network for a new Clover-branded U.S. small-business credit card planned for 2027, the pair will simplify omnichannel Amex acceptance and Shop Small marketing for Clover merchants, and Fiserv selected Amex as its primary North America corporate card and business-travel provider; no issuer, pricing, rewards or launch month was disclosed. <span class="why">Why it matters: a Clover card and deeper Amex acceptance support merchant-solutions attach and retention in the segment under pressure, though revenue is unquantified and the 2027 launch is outside the current guidance test.</span> <a href="https://www.tradingview.com/news/business_wire:fd6eb3bc5aeff:0-american-express-and-fiserv-expand-global-strategic-partnership-to-bring-increased-value-and-payments-capabilities-to-businesses/">Business Wire (Dec 16)</a> <a href="https://www.pymnts.com/partnerships/2026/fiserv-picks-american-express-for-small-business-clover-card/">PYMNTS (Dec 16)</a></li></ul>
+  </section>
+  <section class="card" data-company="FNMA">
+    <h2>FNMA — Fannie Mae</h2>
+    <ul><li><span class="date">2026-12-16</span> — Reported (proposal, no FHFA action yet): the Community Home Lenders of America asked FHFA to let Fannie Mae and Freddie Mac score lender soft-pull credit data through Desktop Underwriter/Loan Product Advisor without a separate FICO/VantageScore royalty, and FHFA Director Bill Pulte replied on social media that the agency is &ldquo;on it.&rdquo; (Missed by the Dec 18 feed; carried on its event date.) <span class="why">Why it matters: adoption would expand the GSEs&rsquo; underwriting role and cut a $60–$120 two-applicant prequalification cost, potentially supporting origination volume, but FHFA has announced no proposal, timetable or safety-and-soundness terms.</span> <a href="https://www.housingwire.com/articles/chla-soft-pull-gse-credit-score-proposal-fhfa/">HousingWire (Dec 16)</a></li><li><span class="date">2026-12-16</span> — Fannie Mae&rsquo;s Servicing Guide update SVC-2026-07 revised allowable routine-foreclosure time frames in 11 jurisdictions for foreclosure sales on or after Jan 1, 2027. (Missed by the Dec 18 feed; carried on its event date.) <span class="why">Why it matters: tighter benchmarks can affect servicer compensatory-fee exposure and the pace and cost of resolving defaulted loans, though no earnings impact was disclosed.</span> <a href="https://SingleFamily.FannieMae.com/news-events/announcement-svc-2026-07-servicing-guide-update">Fannie Mae SVC-2026-07</a></li></ul>
+  </section>
+  <section class="card" data-company="GEV">
+    <h2>GEV — GE Vernova</h2>
+    <ul><li><span class="date">2026-12-16</span> — Texas regulators (TCEQ) approved air-quality and emissions permits for Chevron/Joulent&rsquo;s Project Kilby, the ~2.67 GW gas plant in Reeves County supplying Microsoft&rsquo;s Pecos data-center campus under a 20-year take-or-pay PPA signed in June; most generation is to come from GE Vernova large-frame turbines (five 7HA units in the permit application, ~2.1 GW) with Solar Turbines supplying the rest, first power targeted 2028 and Chevron&rsquo;s final investment decision still pending (targeted by year-end, may slip to 2027). <span class="why">Why it matters: permitting de-risks conversion of a marquee data-center gas order into backlog/revenue, but FID has not been taken and no new GEV order value was disclosed. (Missed by the Dec 17 feed; carried on its event date.)</span> <a href="https://megawattwire.com/articles/texas-clears-chevron-s-2-67-gw-permian-gas-plant-for-microsoft-supply">Megawatt Wire (Dec 16)</a> <a href="https://www.zacks.com/stock/news/3047247/chevron-wins-texas-permits-can-ai-power-fuel-its-next-growth-leg">Zacks (Dec 17)</a></li></ul>
+  </section>
+  <section class="card" data-company="GOOGL">
+    <h2>GOOGL — Alphabet</h2>
+    <ul><li><span class="date">2026-12-21</span> — Italy&rsquo;s competition authority opened an investigation into Google over unilateral changes to subscription digital services and allegedly incomplete or unclear information about AI-service usage limits and plan differences. <span class="why">Why it matters: another European consumer-law front on Gemini monetization and usage-limit design, though no revenue exposure or penalty estimate was disclosed and no infringement has been established.</span> <a href="https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/">Reuters (Dec 21)</a></li><li><span class="date">2026-12-18</span> — Google launched Gemini Helium for high-volume workloads, parallel subagents and everyday tasks, priced at $1.50/$7.50 per million input/output tokens with a 1M-token context window, rolling out across the Gemini API, AI Studio, Antigravity, Gemini for business, the Gemini app and AI Mode for Pro/Ultra subscribers; Google claims it matches Hydrogen&rsquo;s top intelligence score at default thinking while using over 40% fewer output tokens. <span class="why">Why it matters: lower token cost at the same list price supports AI-agent volume and unit economics across Search, Workspace and Cloud, subject to independent verification of Google&rsquo;s benchmarks.</span> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google (Dec 18)</a></li><li><span class="date">2026-12-16</span> — Google agreed to pay a record $1 billion to settle FTC charges that it turned Gemini (chatbot and Gemini-powered Search) on by default for children under 13 without clear parental notice/consent, in violation of the COPPA Rule and the FTC Act; the proposed order (filed Dec 16 in N.D. Cal., 2-0 Commission vote, needs a judge&rsquo;s approval) also requires an AI-chatbot-free Search version for under-13s, deletion of children&rsquo;s Gemini data collected without consent, and a COPPA compliance program. <span class="why">Why it matters: $1 billion is immaterial to Alphabet&rsquo;s cash flow but the conduct terms constrain how Gemini is distributed to schools/families and set a COPPA precedent for AI defaults. (Missed by the Dec 17 feed; carried on its event date.)</span> <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law">FTC (Dec 16)</a> <a href="https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278">The Register (Dec 17)</a></li></ul>
+  </section>
+  <section class="card" data-company="ITOCY">
+    <h2>ITOCY — Itochu ADR</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="JNJ">
+    <h2>JNJ — Johnson &amp; Johnson</h2>
+    <ul><li><span class="date">2026-12-22</span> — A Texas appeals court affirmed dismissal of Johnson &amp; Johnson and Kenvue Inc. from Texas&rsquo;s Tylenol deceptive-marketing suit (and the fraudulent-transfer claim over the 2023 Kenvue spinoff against all defendants), leaving only deceptive-marketing claims against Kenvue Brands; Reuters noted no scientific evidence links Tylenol to autism. <span class="why">Why it matters: it removes J&amp;J itself from this state suit and rejects the spinoff-as-shield theory in Texas, narrowing (not ending) Tylenol litigation exposure.</span> <a href="https://www.reuters.com/world/tylenol-makers-defeat-texas-lawsuit-over-alleged-autism-risk-2026-12-22/">Reuters (Dec 22)</a></li><li><span class="date">2026-12-21</span> — Johnson &amp; Johnson (through Janssen Biotech) entered a strategic collaboration with VERAXA Biotech to develop multiple T-cell engagers on VERAXA&rsquo;s BiTAC platform, paying $35 million upfront including R&amp;D funding, with up to $1.112 billion in milestones plus royalties. <span class="why">Why it matters: a capital-light, milestone-heavy option on differentiated oncology T-cell engagers; targets, indications and data were not disclosed, so value is entirely in future program selection.</span> <a href="https://www.biospace.com/press-releases/veraxa-biotech-enters-into-first-strategic-t-cell-engager-collaboration">VERAXA release via BioSpace (Dec 21)</a></li><li><span class="date">2026-12-17</span> — Nanobiotix said the Johnson &amp; Johnson-sponsored Phase 3 NANORAY-312 trial of JNJ-1900 in locally advanced head-and-neck cancer now has an estimated primary-completion date of Q4 2028, based on expected enrollment and projected event rate, while Phase 2 CONVERGE lung-cancer data analysis remains projected for H1 2027. (Missed by the Dec 18&ndash;19 feeds; carried on its event date.) <span class="why">Why it matters: it pushes the registrational head-and-neck timeline well beyond the previously reported H1 2027 expectation, delaying potential filing/commercialization, though no efficacy or safety failure was announced.</span> <a href="https://WWW.GLOBENEWSWIRE.COM/news-release/2026/12/17/3424120/0/en/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program.html">Nanobiotix / GlobeNewswire (Dec 17)</a></li></ul>
+  </section>
+  <section class="card" data-company="MP">
+    <h2>MP — MP Materials</h2>
+    <ul><li><span class="date">2026-12-22</span> — MP rose 14.0% to $40.83 as rare-earth names rallied on China&rsquo;s warning of countermeasures to the U.S. chip-export bill, ahead of the Jan. 1, 2027 Pentagon magnet rule (no covered-country material at any stage) and the Jan. 10 expiry of China&rsquo;s pause on some rare-earth export controls; no MP announcement and no specific Chinese rare-earth measure were reported. <span class="why">Why it matters: the move prices scarcity/policy optionality for U.S. supply, but the fundamental settlers remain Jan. 1 implementation/waivers and whether China extends or lets the Jan. 10 pause lapse.</span> <a href="https://www.tipranks.com/news/why-did-mp-materials-stock-gain-14-on-tuesday">TipRanks (Dec 22)</a></li><li><span class="date">2026-12-17</span> — MP Materials expanded its board from seven to eight directors and elected Joseph W. Gorder (former Valero Energy chairman/CEO) as a Class I director, term expiring at the 2027 annual meeting. <span class="why">Why it matters: adds large-scale industrial/energy operating experience to the board as Mountain Pass and magnet capacity scale, but it is a governance step with no disclosed change to strategy, capital plans or the Pentagon-waiver question.</span> <a href="https://www.businesswire.com/news/home/20261217207894/en/">Business Wire (Dec 17)</a></li></ul>
+    <p class="none">The Dec 4 reported Pentagon urgent-case waivers remain unconfirmed, with no directive reported Dec 5&ndash;23 (morning).</p>
+  </section>
+  <section class="card" data-company="NFLX">
+    <h2>NFLX — Netflix</h2>
+    <ul><li><span class="date">2026-12-17</span> — FIFA and Netflix confirmed Netflix won the U.S. English- and Spanish-language rights (including Puerto Rico) to the 2030 and 2034 men&rsquo;s World Cups — all 104 matches each, across all subscription tiers, with free in-person watch parties; terms were not disclosed, with reports valuing the bid at $3.75&ndash;4 billion, about $700 million above rival offers. <span class="why">Why it matters: confirmation (the Dec 11 report below was unconfirmed) locks in a second marquee live-sports pillar alongside the 2027/2031 Women&rsquo;s World Cups, supporting engagement/advertising — at a reported price that must be earned back over two tournaments.</span> <a href="https://www.reuters.com/sports/soccer/netflix-wins-us-rights-2030-2034-world-cup-fifa-confirms-2026-12-17/">Reuters (Dec 17)</a> <a href="https://www.usatoday.com/story/sports/soccer/2026/12/17/netflix-gets-streaming-rights-for-2030-2034-world-cup/93285151007/">USA Today (Dec 17)</a></li></ul>
+  </section>
+  <section class="card" data-company="UNP">
+    <h2>UNP — Union Pacific</h2>
+    <ul><li><span class="date">2026-12-21</span> — Incoming Senate Commerce Committee Chair Maria Cantwell wrote the STB raising concerns about the Union Pacific&ndash;Norfolk Southern merger, saying the combined railroad would control approximately half of U.S. freight rail traffic and questioning effects on competition, costs and Washington state. <span class="why">Why it matters: senior congressional opposition adds political pressure to a review already carrying integrity and retaliation-production issues, even though the STB, not Congress, decides.</span> <a href="https://www.reuters.com/world/us/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-2026-12-21/">Reuters (Dec 21)</a></li><li><span class="date">2026-12-16</span> — BNSF and CSX asked STB Administrative Law Judge Jenifer Soulikias to order Union Pacific to produce, within seven days of an order, a second undisclosed memorandum of understanding with the Terminal Railroad Association of St. Louis, beyond the Nov. 18 settlement UP filed Dec. 14 in which TRRA agreed not to oppose the merger; UP has refused to produce it. (Missed by earlier feeds; reported Dec. 20, carried on its event date.) <span class="why">Why it matters: the document bears on whether UP&rsquo;s five proposed ways of relinquishing TRRA control would work and whether TRRA stays neutral at the St. Louis gateway — a second integrity issue alongside the retaliation-production order.</span> <a href="https://www.railway.supply/union-pacific-faces-bnsf-csx-push-to-see-second-trra-deal/">Railway Supply (Dec 20)</a></li><li><span class="date">2026-12-18</span> — The Surface Transportation Board found Union Pacific had not fully complied with its Nov 4 order (Decision No. 45) on potential or threatened retaliation against merger-proceeding participants in FD 36873: UP may not narrow the search by questionnaire, railroad/union talks are in scope, and by Jan 8, 2027 UP must file amended sworn statements from all 32 officials plus former legal chief Craig Richardson, search every designated official&rsquo;s records, disclose its methodology, list outward-facing jobs and file a revised privilege log; there was no finding that retaliation occurred and no ruling yet on BNSF&rsquo;s deposition notices. <span class="why">Why it matters: it escalates conduct and credibility risk in the merger case and creates a hard Jan 8 settler; approval risk is unchanged in form but the Board&rsquo;s patience is visibly thinning.</span> <a href="https://www.stb.gov/resources/major-railroad-mergers/">STB major-merger page (Dec 18)</a> <a href="https://www.trains.com/pro/freight/class-i/regulators-order-up-to-provide-more-information-on-potential-merger-related-retaliation/">Trains (Dec 18)</a></li></ul>
+  </section>
+  <section class="card" data-company="WMT">
+    <h2>WMT — Walmart</h2>
+    <ul><li><span class="date">2026-12-18</span> — Reported: Walmart U.S. eCommerce/marketing EVP Tracy Poulliot told FOX Business Walmart surpassed 2 million drone deliveries in November, months after its 1 millionth flight in May, with Wing/Zipline delivery in as little as 30 minutes in select markets. (Missed by the Dec 19 feed; carried on its event date.) <span class="why">Why it matters: doubling cumulative drone volume in about six months is evidence the convenience/Walmart+ moat is scaling, though no order economics or market-count update was disclosed.</span> <a href="https://foxbusiness.com/retail/walmart-reveals-surprising-last-minute-holiday-items-ordered-via-drone-hitting-2m-deliveries">FOX Business (Dec 18)</a></li><li><span class="date">2026-12-17</span> — Walmart Connect launched an exclusive Walmart Creator for Advertisers pilot pairing Walmart creators with advertisers (P&amp;G as launch partner), with paid Meta/TikTok amplification using Walmart audiences and closed-loop sales measurement; no pricing or scale was disclosed. (Missed by the Dec 18 feed; carried on its event date.) <span class="why">Why it matters: it extends the high-margin retail-media moat, but at pilot scale with no economics disclosed.</span> <a href="https://www.walmartconnect.com/resources/articles/2026/walmart-connect-walmart-creator-announcement">Walmart Connect (Dec 17)</a></li></ul>
+  </section>
+  <footer>
+    Source window: December 16&ndash;December 23, 2026.
+  </footer>
+
+</div>
+<script>
+  (function () {
+    var select = document.getElementById("companyFilter");
+    var search = document.getElementById("companySearch");
+    var cards = document.querySelectorAll("section.card");
+    function apply() {
+      var value = select.value;
+      var q = (search.value || "").toLowerCase();
+      cards.forEach(function (card) {
+        var byCompany = (value === "all" || card.getAttribute("data-company") === value);
+        var bySearch = (!q || card.textContent.toLowerCase().indexOf(q) !== -1);
+        card.style.display = (byCompany && bySearch) ? "" : "none";
+      });
+    }
+    select.addEventListener("change", apply);
+    search.addEventListener("input", apply);
+  })();
+</script>
+</body>
+</html>
