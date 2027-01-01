@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Company News — Valuation &amp; Future Prospects</title>
+<style>  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#f2f2f7;color:#1c1c1e;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+  header{background:#fff;border-radius:20px;padding:22px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+  .meta{color:#6b7280;font-size:15px;margin:0}
+  .home{margin:0 0 12px}
+  .home a{display:inline-block;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#fff;font-size:15px}
+  a.card{display:block;background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08);color:#1c1c1e;text-decoration:none}
+  a.card strong{display:block;font-size:20px;color:#0b5cab}
+  a.card span{color:#6b7280;font-size:15.5px}
+  section.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  h2{font-size:20px;line-height:1.3;margin:0 0 10px}
+  ul{margin:6px 0 12px;padding-left:22px}
+  li{margin:10px 0}
+  .date{display:inline-block;background:#e6f4ea;color:#14532d;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+  .why{color:#55565a;font-size:15.5px}
+  .none{color:#6b7280;font-size:16px;margin:0 0 12px}
+  a{color:#0b5cab;font-weight:600;text-decoration:none}
+  section.card a{display:inline-block;margin-top:8px;padding:8px 14px;border:1px solid #c7d9f5;border-radius:999px;background:#f4f8ff;font-size:15px}
+  .filter{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .filter label{display:block;font-weight:700;margin-bottom:8px}
+  .filter select,.filter input{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #c7d9f5;border-radius:12px;background:#f4f8ff;color:#1c1c1e;margin-bottom:10px}
+  .note{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  footer{color:#6b7280;font-size:13.5px;line-height:1.5;padding:8px 4px 0}
+  @media (min-width:700px){.wrap{padding:28px 20px 48px} h1{font-size:32px}}
+  @media (max-width:480px){body{font-size:17px} .wrap{padding:12px} header{padding:20px 16px} section.card{padding:16px} h1{font-size:26px} h2{font-size:19px}}
+  @media (prefers-color-scheme:dark){
+    body{background:#000;color:#f2f2f7}
+    header,section.card,a.card,.filter,.note{background:#1c1c1e;box-shadow:none;border:1px solid #2c2c2e}
+    .meta,a.card span,footer,.none{color:#9ca3af}
+    .home a{background:#1c1c1e;border-color:#2a4a73;color:#9cc3ff}
+    .filter select,.filter input{background:#12233f;border-color:#2a4a73;color:#f2f2f7}
+    .date{background:#14331f;color:#a7f3c8}
+    .why{color:#b0b3b8}
+    a{color:#7fb3ff}
+    section.card a{background:#12233f;border-color:#2a4a73;color:#9cc3ff}
+    a.card strong{color:#9cc3ff}
+  }</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="home"><a href="../../index.html">&larr; Back to home</a></p>
+    <header>
+    <h1>Company News — Valuation &amp; Future Prospects</h1>
+    <p class="meta">Last updated: Friday, January 1, 2027, 7:00 AM ET &middot; News list: 17 companies &middot; Window: December 25, 2026&ndash;January 1, 2027</p>
+  </header>
+  <div class="note">
+    <strong>Filter:</strong> Only news that could materially affect a company's valuation or future prospects is included — earnings/guidance, major orders, regulation, litigation, leadership, M&amp;A, capex, pricing, and moat developments. Routine price moves, lone analyst rating changes, and unverified rumors are excluded. SEC filings are covered separately in the daily feed and are not used as a news source here. This is information only, not a recommendation, and no trades are placed.
+  </div>
+  <div class="filter">
+  <label for="companyFilter">Choose a company</label>
+  <select id="companyFilter" aria-label="Choose a company">
+    <option value="all">All companies</option>
+    <option value="upcoming">Upcoming in the next week</option>
+    <option value="AAPL">AAPL — Apple</option>
+    <option value="AMZN">AMZN — Amazon</option>
+    <option value="ASML">ASML — ASML Holding</option>
+    <option value="AWK">AWK — American Water Works</option>
+    <option value="BR">BR — Broadridge</option>
+    <option value="BRK-A">BRK-A — Berkshire Hathaway</option>
+    <option value="FCX">FCX — Freeport-McMoRan</option>
+    <option value="FISV">FISV — Fiserv</option>
+    <option value="FNMA">FNMA — Fannie Mae</option>
+    <option value="GEV">GEV — GE Vernova</option>
+    <option value="GOOGL">GOOGL — Alphabet</option>
+    <option value="ITOCY">ITOCY — Itochu ADR</option>
+    <option value="JNJ">JNJ — Johnson & Johnson</option>
+    <option value="MP">MP — MP Materials</option>
+    <option value="NFLX">NFLX — Netflix</option>
+    <option value="UNP">UNP — Union Pacific</option>
+    <option value="WMT">WMT — Walmart</option>
+  </select>
+  <label for="companySearch">Search</label>
+  <input id="companySearch" type="search" placeholder="Search news, e.g. earnings, merger, pricing" aria-label="Search news" />
+</div>
+<section class="card" data-company="upcoming">
+    <h2>Upcoming in the next week</h2>
+    <ul>
+        <li><span class="date">Fri, Jan 1, 2027</span> &mdash; 15% refined-copper import tariff takes effect (FCX), rising to 30% Jan. 1, 2028; S. 6088 becomes law without Trump&rsquo;s signature around Jan. 1&ndash;2 (150-day MATCH/BIS clock); Pentagon magnet rule takes effect (MP); FHA accepts VantageScore 4.0 / FICO 10T.</li>
+        <li><span class="date">Wed, Jan 6, 2027</span> &mdash; STB supplemental information due in the UNP/NS merger case (FD 36873); UP retaliation production due Jan. 8.</li>
+        <li><span class="date">Pending</span> &mdash; Whether the Busan extension to July 10, 2027 extends China&rsquo;s rare-earth suspension (was expiring Jan. 10) on the same terms &mdash; implementing notices still not published.</li>
+    </ul>
+  </section>
+  <section class="card" data-company="AAPL">
+    <h2>AAPL — Apple</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="AMZN">
+    <h2>AMZN — Amazon</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="ASML">
+    <h2>ASML — ASML Holding</h2>
+    <ul><li><span class="date">2026-12-31</span> &mdash; Reuters reviewed more than 50 previously unreported Chinese corporate records showing Chinese chipmakers remain heavily dependent on foreign machinery and servicing expertise: an estimated 343 ASML immersion lithography machines were imported by Chinese-owned fabs from 2012 to early 2026, China is expected to produce just five domestic immersion machines in 2026, and a SMIC filing put the replacement cost of one ASML immersion machine at 821 million yuan ($123 million), nearly 60% above its 516 million yuan book cost. <span class="why">Why it matters: it evidences ASML&rsquo;s installed-base moat and servicing leverage just as S. 6088 (MATCH Act provisions) becomes law unsigned around Jan. 1&ndash;2, with BIS countrywide/servicing-license rules due within 150 days &mdash; the same dependence that supports pricing is what the servicing controls target.</span> <a href="https://www.tbsnews.net/worldbiz/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-1647841">Reuters via TBS (Dec 31)</a></li><li><span class="date">2026-12-30</span> &mdash; SK hynix disclosed in a Korean regulatory filing that it plans to acquire deep-ultraviolet (DUV) scanner equipment worth &euro;6.53 billion ($6.94 billion) from ASML over two years. <span class="why">Why it matters: a large, dated DUV order from a leading memory maker supports ASML&rsquo;s non-China demand and backlog visibility while MATCH allied-alignment pressure on China sales/servicing remains the offsetting risk; disclosed after the Dec. 29 U.S. close.</span> <a href="https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/">Reuters (Dec 30)</a></li><li><span class="date">2026-12-27</span> &mdash; President Trump reversed his Dec. 24 signing pledge, saying Sunday he will not sign the Export Controls Modernization Act (S. 6088), calling it unnecessary, but will allow it to become law without his signature; it is not yet in force, with enactment expected around Jan. 1&ndash;2. <span class="why">Why it matters: enactment itself is unchanged &mdash; MATCH allied-alignment pressure on ASML&rsquo;s China DUV sales/servicing remains the base case &mdash; but a president publicly disowning the law raises implementation/enforcement uncertainty and the risk calculus around Chinese retaliation.</span> <a href="https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/">Reuters (Dec 27)</a></li></ul>
+  </section>
+  <section class="card" data-company="AWK">
+    <h2>AWK — American Water Works</h2>
+    <ul><li><span class="date">2026-12-31</span> &mdash; American Water and Essential Utilities announced the North Carolina Utilities Commission issued an order approving their proposed all-stock merger, the sixth favorable regulatory action (after Kentucky, Ohio, Virginia, Illinois and New Jersey); settlement agreements in Pennsylvania and Texas still need commission approval, and closing is expected by the end of Q1 2027 subject to remaining approvals. <span class="why">Why it matters: each state clearance de-risks the combined company (4.7M+ water/wastewater and 740,000+ gas connections) closing on the guided timetable; Pennsylvania/Texas are the named remaining hurdles.</span> <a href="https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html">PR Newswire release (Dec 31)</a></li></ul>
+  </section>
+  <section class="card" data-company="BR">
+    <h2>BR — Broadridge</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="BRK-A">
+    <h2>BRK-A — Berkshire Hathaway</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="FCX">
+    <h2>FCX — Freeport-McMoRan</h2>
+    <ul><li><span class="date">2026-12-30</span> &mdash; President Trump ordered a 15% tariff on refined copper imports from Jan. 1, 2027, rising to 30% a year later, covering cathodes, wire bars, billets and unwrought alloys (ores, concentrates and scrap excluded; no country exempt outright). <span class="why">Why it matters: Freeport-McMoRan and Rio Tinto operate the only two primary U.S. copper smelters and the U.S. produces about half the refined copper it consumes, so a durable import duty supports U.S. refined-copper pricing and Freeport&rsquo;s domestic smelting/refining position; refund/deal carve-outs by Jan. 1, 2028 are the uncertainty.</span> <a href="https://www.reuters.com/world/us/what-do-trumps-new-copper-tariffs-cover-who-supplies-us-2026-12-31/">Reuters (Dec 31)</a></li></ul>
+  </section>
+  <section class="card" data-company="FISV">
+    <h2>FISV — Fiserv</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="FNMA">
+    <h2>FNMA — Fannie Mae</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="GEV">
+    <h2>GEV — GE Vernova</h2>
+    <ul><li><span class="date">2026-12-30</span> &mdash; NRG Energy signed a 15-year power purchase agreement to supply about 1 GW to an unnamed investment-grade cloud/AI hyperscaler in Texas, supporting a planned $3.2 billion, 1.2-GW gas plant near Donie (first unit late 2029, full contracted capacity early 2030) that will use equipment, construction and labor capacity secured through NRG&rsquo;s venture with GE Vernova and TIC (Kiewit). <span class="why">Why it matters: a contracted hyperscaler-backed project converts GE Vernova gas-turbine slot reservations into a dated build, supporting backlog conversion; no GE Vernova order value was disclosed.</span> <a href="https://www.nrg.com/en/about/newsroom/2026/46251">NRG release (Dec 30)</a> <a href="https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/">Reuters (Dec 30)</a></li></ul>
+  </section>
+  <section class="card" data-company="GOOGL">
+    <h2>GOOGL — Alphabet</h2>
+    <ul><li><span class="date">2026-12-29</span> &mdash; Google said a hacker broke into a cloud testing environment over the Christmas holiday and stole copies of code from two widely available Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon. <span class="why">Why it matters: theft of model code goes to the durability of Alphabet&rsquo;s AI moat and security controls; Alphabet&rsquo;s filing says there are no signs of model tampering or access to customer, user or training data, and no indication other (including unreleased) models were accessed.</span> <a href="https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/">Reuters (Dec 29)</a></li></ul>
+  </section>
+  <section class="card" data-company="ITOCY">
+    <h2>ITOCY — Itochu ADR</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="JNJ">
+    <h2>JNJ — Johnson &amp; Johnson</h2>
+    <ul><li><span class="date">2026-12-29</span> &mdash; Johnson &amp; Johnson said it is moving ahead with the $5.5 billion settlement of tens of thousands of ovarian-cancer talc lawsuits after winning support from nearly all plaintiffs, with an initial $3 billion payment due in Q1 2027; $5.5 billion remains its best estimate of total value, though the payout is not capped. <span class="why">Why it matters: clearing the 95% participation condition (of 76,000 claims) largely removes a decade-long litigation overhang on existing claims, at a quantified cash cost; future lawsuits are not covered.</span> <a href="https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/">Reuters (Dec 29)</a></li><li><span class="date">2026-12-28</span> &mdash; Johnson &amp; Johnson completed its acquisition of Ollin Biosciences for $2.2 billion upfront, with potential additional regulatory and commercial milestone payments, adding OLN324, an investigational Phase 3 bispecific fusion protein for retinal vascular diseases (wet AMD and diabetic macular edema). <span class="why">Why it matters: the deal moves a Phase 3 ophthalmology asset into J&amp;J&rsquo;s pipeline; the expected adjusted EPS dilution (about $0.90 in 2026 and $0.07 in 2027) was already disclosed Dec. 1, so completion itself brings no new guidance change.</span> <a href="https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline">Johnson &amp; Johnson release (Dec 28)</a></li><li><span class="date">2026-12-25</span> &mdash; Johnson &amp; Johnson announced China&rsquo;s NMPA approved subcutaneous amivantamab (Rybrevant) as monotherapy for adults with locally advanced/metastatic EGFR exon 20 insertion NSCLC progressing during/after platinum chemotherapy &mdash; its fourth NSCLC indication in China; no price, reimbursement or launch date disclosed. <span class="why">Why it matters: incremental label expansion for an oncology growth asset in China, with minutes-long subcutaneous dosing vs IV; modest alone, but supports the Innovative Medicine growth narrative.</span> <a href="https://lungdaily.org/news/2026-12-26-china-approves-subcutaneous-amivantamab-for-egfr-exon-20-insertion-nsc/">LungDaily, citing J&amp;J release (Dec 25)</a></li></ul>
+  </section>
+  <section class="card" data-company="MP">
+    <h2>MP — MP Materials</h2>
+    <ul><li><span class="date">2026-12-27</span> &mdash; President Trump said Sunday he will not sign S. 6088, calling it unnecessary, but will allow it to become law without his signature around Jan. 1&ndash;2; it is not yet in force. <span class="why">Why it matters: the chip-controls trigger for possible Chinese rare-earth retaliation still proceeds, supporting ex-China scarcity value for Mountain Pass, but presidential disavowal adds enforcement uncertainty; Jan. 1 Pentagon magnet rule and the unconfirmed Busan rare-earth suspension terms remain the settlers.</span> <a href="https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/">Reuters (Dec 27)</a></li><li><span class="date">2026-12-24</span> — President Trump told NBC News he will sign S. 6088 (&ldquo;I&rsquo;m not going to do a veto&rdquo;), though he had not signed it as of Dec. 24; China&rsquo;s Foreign Ministry warned of &ldquo;resolute countermeasures&rdquo; if the bill is not halted, and MP closed Dec. 24 at $41.56. <span class="why">Why it matters: enactment is now the base case, raising the probability of the reported Chinese rare-earth retaliation that would lift ex-China scarcity value for Mountain Pass &mdash; while the Busan extension&rsquo;s rare-earth suspension terms remain unconfirmed; Jan. 1 Pentagon magnet rule is the next settler.</span> <a href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/">Reuters (Dec 24)</a></li></ul>
+    <p class="none">The Dec 4 reported Pentagon urgent-case waivers remain unconfirmed, with no directive reported Dec 5&ndash;Jan 1 (morning).</p>
+  </section>
+  <section class="card" data-company="NFLX">
+    <h2>NFLX — Netflix</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="UNP">
+    <h2>UNP — Union Pacific</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <section class="card" data-company="WMT">
+    <h2>WMT — Walmart</h2>
+    <p class="none">No important valuation-relevant news found in the window.</p>
+  </section>
+  <footer>
+    Source window: December 25, 2026&ndash;January 1, 2027.
+  </footer>
+
+</div>
+<script>
+  (function () {
+    var select = document.getElementById("companyFilter");
+    var search = document.getElementById("companySearch");
+    var cards = document.querySelectorAll("section.card");
+    function apply() {
+      var value = select.value;
+      var q = (search.value || "").toLowerCase();
+      cards.forEach(function (card) {
+        var byCompany = (value === "all" || card.getAttribute("data-company") === value);
+        var bySearch = (!q || card.textContent.toLowerCase().indexOf(q) !== -1);
+        card.style.display = (byCompany && bySearch) ? "" : "none";
+      });
+    }
+    select.addEventListener("change", apply);
+    search.addEventListener("input", apply);
+  })();
+</script>
+</body>
+</html>
